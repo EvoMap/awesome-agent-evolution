@@ -1,815 +1,803 @@
 {
-  "generated_at": "2026-11-23T09:04:25.674Z",
+  "generated_at": "2026-11-30T09:04:40.334Z",
   "query_count": 8,
-  "total_results": 71,
+  "total_results": 68,
   "items": [
     {
-      "title": "🦞 OpenClaw Ecosystem Digest 2026-11-23",
-      "url": "https://github.com/kouweizhu/agents-radar/issues/1095",
-      "repo": "kouweizhu/agents-radar",
-      "author": "github-actions[bot]",
-      "comments": 0,
-      "created": "2026-11-23T03:37:51Z",
-      "score": 18,
-      "labels": [
-        "openclaw-en"
-      ]
-    },
-    {
-      "title": "AI Engineer 周报 2026-11-23",
-      "url": "https://github.com/hulkbai-beep/ai-engineer-enhance/issues/6",
-      "repo": "hulkbai-beep/ai-engineer-enhance",
-      "author": "hulkbai-beep",
-      "comments": 0,
-      "created": "2026-11-23T01:35:27Z",
-      "score": 16,
-      "labels": []
-    },
-    {
-      "title": "Weekly arXiv digest — 2026-11-23",
-      "url": "https://github.com/SJTU-DMTai/Awesome-Data-Agent-Papers/issues/65",
-      "repo": "SJTU-DMTai/Awesome-Data-Agent-Papers",
-      "author": "github-actions[bot]",
-      "comments": 0,
-      "created": "2026-11-23T08:39:26Z",
-      "score": 16,
-      "labels": [
-        "paper-candidate"
-      ]
-    },
-    {
-      "title": "[Synthesis] 2026 近期跨学科记忆综述全景：AI/系统综述、开源社区信号与生物/医学可借鉴机制",
-      "url": "https://github.com/Snseam/awesome-agent-memory/issues/46",
-      "repo": "Snseam/awesome-agent-memory",
-      "author": "Snseam",
-      "comments": 0,
-      "created": "2026-11-22T18:09:25Z",
-      "score": 15,
-      "labels": [
-        "documentation",
-        "enhancement"
-      ]
-    },
-    {
-      "title": "📊 AI CLI Tools Digest 2026-11-23",
-      "url": "https://github.com/kouweizhu/agents-radar/issues/1094",
-      "repo": "kouweizhu/agents-radar",
-      "author": "github-actions[bot]",
-      "comments": 0,
-      "created": "2026-11-23T03:37:50Z",
-      "score": 14,
-      "labels": [
-        "digest-en"
-      ]
-    },
-    {
-      "title": "📊 AI CLI 工具社区动态日报 2026-11-23",
-      "url": "https://github.com/kouweizhu/agents-radar/issues/1091",
-      "repo": "kouweizhu/agents-radar",
-      "author": "github-actions[bot]",
-      "comments": 0,
-      "created": "2026-11-23T03:37:48Z",
-      "score": 14,
-      "labels": [
-        "digest"
-      ]
-    },
-    {
-      "title": "[IEEE Access] SC-A2A and 10-paper prior-art matrix mapped to VEPD TOCTOU attack scenarios",
-      "url": "https://github.com/DBChoi85/PMI-AI/issues/46",
-      "repo": "DBChoi85/PMI-AI",
-      "author": "DBChoi85",
-      "comments": 0,
-      "created": "2026-11-23T01:13:08Z",
-      "score": 13,
-      "labels": []
-    },
-    {
-      "title": "📊 AI CLI Tools Digest 2026-11-23",
-      "url": "https://github.com/Chestnuts-Sisyphus/gittok/issues/2084",
-      "repo": "Chestnuts-Sisyphus/gittok",
-      "author": "github-actions[bot]",
-      "comments": 0,
-      "created": "2026-11-23T00:42:07Z",
-      "score": 13,
-      "labels": [
-        "digest-en"
-      ]
-    },
-    {
-      "title": "[Project Proposal] hippo-memory",
-      "url": "https://github.com/aaif/project-proposals/issues/73",
-      "repo": "aaif/project-proposals",
-      "author": "kitfunso",
-      "comments": 0,
-      "created": "2026-11-22T22:53:03Z",
-      "score": 13,
-      "labels": [
-        "New"
-      ]
-    },
-    {
-      "title": "Latest 10 Papers - November 23, 2026",
-      "url": "https://github.com/zeaoji/MyDailyArXiv/issues/220",
-      "repo": "zeaoji/MyDailyArXiv",
-      "author": "github-actions[bot]",
-      "comments": 0,
-      "created": "2026-11-22T21:55:37Z",
-      "score": 13,
-      "labels": [
-        "documentation"
-      ]
-    },
-    {
-      "title": "📊 AI CLI Tools Digest 2026-11-23",
-      "url": "https://github.com/duanyytop/agents-radar/issues/4441",
-      "repo": "duanyytop/agents-radar",
-      "author": "github-actions[bot]",
-      "comments": 0,
-      "created": "2026-11-23T03:08:32Z",
-      "score": 12,
-      "labels": [
-        "digest-en"
-      ]
-    },
-    {
-      "title": "📚 论文日报 - 2026-11-23",
-      "url": "https://github.com/Wait021/ArxivDaily/issues/20",
-      "repo": "Wait021/ArxivDaily",
-      "author": "Wait021",
-      "comments": 1,
-      "created": "2026-11-23T03:25:02Z",
-      "score": 12,
-      "labels": [
-        "daily"
-      ]
-    },
-    {
-      "title": "Job-Room scan result 44996357005",
-      "url": "https://github.com/Sensation777/Scan/issues/136",
-      "repo": "Sensation777/Scan",
-      "author": "github-actions[bot]",
-      "comments": 0,
-      "created": "2026-11-22T07:07:52Z",
-      "score": 11,
-      "labels": []
-    },
-    {
-      "title": "🟫 Trends 2026-11-23",
-      "url": "https://github.com/dboeter/daily-diff/issues/304",
+      "title": "🟫 Trends 2026-11-30",
+      "url": "https://github.com/dboeter/daily-diff/issues/334",
       "repo": "dboeter/daily-diff",
       "author": "github-actions[bot]",
       "comments": 0,
-      "created": "2026-11-23T07:25:46Z",
-      "score": 11,
+      "created": "2026-11-30T07:57:42Z",
+      "score": 16,
       "labels": [
         "trends"
       ]
     },
     {
-      "title": "📊 AI CLI Tools Digest 2026-11-23",
-      "url": "https://github.com/HuggerHustle/ai-radar/issues/308",
+      "title": "📈 AI Open Source Trends 2026-11-30",
+      "url": "https://github.com/HuggerHustle/ai-radar/issues/360",
       "repo": "HuggerHustle/ai-radar",
       "author": "github-actions[bot]",
       "comments": 0,
-      "created": "2026-11-23T01:35:45Z",
-      "score": 11,
-      "labels": [
-        "digest"
-      ]
-    },
-    {
-      "title": "AI Agent Radar 周榜 · 2026-W48",
-      "url": "https://github.com/apiiskan/ai-agent-radar/issues/142",
-      "repo": "apiiskan/ai-agent-radar",
-      "author": "github-actions[bot]",
-      "comments": 0,
-      "created": "2026-11-23T07:59:58Z",
-      "score": 10,
-      "labels": [
-        "radar-weekly"
-      ]
-    },
-    {
-      "title": "Bots can work with bots on another server or computer (linked servers, then an A2A bridge)",
-      "url": "https://github.com/seira-bot/seira/issues/394",
-      "repo": "seira-bot/seira",
-      "author": "RamaAditya49",
-      "comments": 0,
-      "created": "2026-11-23T04:15:01Z",
-      "score": 10,
-      "labels": [
-        "enhancement",
-        "P2",
-        "size: L",
-        "area: server",
-        "area: ui",
-        "needs-security-review"
-      ]
-    },
-    {
-      "title": "🦞 OpenClaw Ecosystem Digest 2026-11-23",
-      "url": "https://github.com/datnguyenquy94/news-radar/issues/1183",
-      "repo": "datnguyenquy94/news-radar",
-      "author": "datnguyenquy94",
-      "comments": 0,
-      "created": "2026-11-23T07:12:06Z",
-      "score": 10,
-      "labels": [
-        "openclaw-en"
-      ]
-    },
-    {
-      "title": "Latest 10 Papers - November 23, 2026",
-      "url": "https://github.com/luohongk/Embodied-AI-Daily/issues/1096",
-      "repo": "luohongk/Embodied-AI-Daily",
-      "author": "luohongk",
-      "comments": 0,
-      "created": "2026-11-22T22:30:25Z",
-      "score": 9,
-      "labels": [
-        "documentation"
-      ]
-    },
-    {
-      "title": "Latest 15 Papers - November 22, 2026",
-      "url": "https://github.com/quanyushi/DailyArxiv/issues/213",
-      "repo": "quanyushi/DailyArxiv",
-      "author": "github-actions[bot]",
-      "comments": 0,
-      "created": "2026-11-22T21:56:28Z",
-      "score": 9,
-      "labels": [
-        "documentation"
-      ]
-    },
-    {
-      "title": "Add Webz.io News Search as a search provider",
-      "url": "https://github.com/confused-ai/personaforge/issues/36",
-      "repo": "confused-ai/personaforge",
-      "author": "webz-Integrations",
-      "comments": 0,
-      "created": "2026-11-23T08:00:17Z",
-      "score": 9,
-      "labels": []
-    },
-    {
-      "title": "📈 AI Open Source Trends 2026-11-23",
-      "url": "https://github.com/HuggerHustle/ai-radar/issues/302",
-      "repo": "HuggerHustle/ai-radar",
-      "author": "github-actions[bot]",
-      "comments": 0,
-      "created": "2026-11-23T01:35:21Z",
-      "score": 9,
+      "created": "2026-11-30T02:38:53Z",
+      "score": 15,
       "labels": [
         "trending"
       ]
     },
     {
-      "title": "M5.1 — Diagnose food-search failure and prove ecological viability before further evolution",
-      "url": "https://github.com/kkongiu/neuroevolution-lab/issues/28",
-      "repo": "kkongiu/neuroevolution-lab",
-      "author": "kkongiu",
+      "title": "Latest 10 Papers - November 30, 2026",
+      "url": "https://github.com/luohongk/Embodied-AI-Daily/issues/1107",
+      "repo": "luohongk/Embodied-AI-Daily",
+      "author": "luohongk",
       "comments": 0,
-      "created": "2026-11-21T14:02:08Z",
-      "score": 9,
+      "created": "2026-11-30T03:13:11Z",
+      "score": 14,
+      "labels": [
+        "documentation"
+      ]
+    },
+    {
+      "title": "AI Agent Radar 日报 · 2026-11-29",
+      "url": "https://github.com/apiiskan/ai-agent-radar/issues/149",
+      "repo": "apiiskan/ai-agent-radar",
+      "author": "github-actions[bot]",
+      "comments": 0,
+      "created": "2026-11-29T06:44:19Z",
+      "score": 14,
+      "labels": [
+        "radar-daily"
+      ]
+    },
+    {
+      "title": "📅 2026-11-22 ~ 2026-11-28 本周文献推送（128 篇）",
+      "url": "https://github.com/MaybeBio/Daily-Paper-Agent-protein-structure-ai/issues/13",
+      "repo": "MaybeBio/Daily-Paper-Agent-protein-structure-ai",
+      "author": "github-actions[bot]",
+      "comments": 0,
+      "created": "2026-11-29T15:31:19Z",
+      "score": 13,
       "labels": []
     },
     {
-      "title": "🦞 OpenClaw Ecosystem Digest 2026-11-23",
-      "url": "https://github.com/duanyytop/agents-radar/issues/4442",
-      "repo": "duanyytop/agents-radar",
+      "title": "📅 2026-11-22 ~ 2026-11-28 本周文献推送（128 篇）",
+      "url": "https://github.com/MaybeBio/Daily-Paper-protein-structure-ai/issues/14",
+      "repo": "MaybeBio/Daily-Paper-protein-structure-ai",
       "author": "github-actions[bot]",
       "comments": 0,
-      "created": "2026-11-23T03:08:33Z",
-      "score": 8,
+      "created": "2026-11-29T09:52:19Z",
+      "score": 13,
+      "labels": []
+    },
+    {
+      "title": "📚 Weekly Research Digest — 2026-11-27",
+      "url": "https://github.com/davgrn/research_digest/issues/48",
+      "repo": "davgrn/research_digest",
+      "author": "github-actions[bot]",
+      "comments": 0,
+      "created": "2026-11-27T18:08:53Z",
+      "score": 12,
+      "labels": [
+        "weekly-digest"
+      ]
+    },
+    {
+      "title": "Latest 10 Papers - November 30, 2026",
+      "url": "https://github.com/luohongk/Embodied-AI-Daily/issues/1106",
+      "repo": "luohongk/Embodied-AI-Daily",
+      "author": "luohongk",
+      "comments": 0,
+      "created": "2026-11-29T23:20:10Z",
+      "score": 11,
+      "labels": [
+        "documentation"
+      ]
+    },
+    {
+      "title": "Job-Room scan diagnostic 46383452034",
+      "url": "https://github.com/Sensation777/Scan/issues/153",
+      "repo": "Sensation777/Scan",
+      "author": "github-actions[bot]",
+      "comments": 0,
+      "created": "2026-11-30T08:47:51Z",
+      "score": 11,
+      "labels": []
+    },
+    {
+      "title": "AI Agent Radar 日报 · 2026-11-30",
+      "url": "https://github.com/apiiskan/ai-agent-radar/issues/150",
+      "repo": "apiiskan/ai-agent-radar",
+      "author": "github-actions[bot]",
+      "comments": 0,
+      "created": "2026-11-30T07:25:47Z",
+      "score": 11,
+      "labels": [
+        "radar-daily"
+      ]
+    },
+    {
+      "title": "📈 AI Open Source Trends 2026-11-30",
+      "url": "https://github.com/kouweizhu/agents-radar/issues/1172",
+      "repo": "kouweizhu/agents-radar",
+      "author": "github-actions[bot]",
+      "comments": 0,
+      "created": "2026-11-30T04:03:17Z",
+      "score": 11,
+      "labels": [
+        "trending-en"
+      ]
+    },
+    {
+      "title": "🦞 OpenClaw Ecosystem Digest 2026-11-30",
+      "url": "https://github.com/kouweizhu/agents-radar/issues/1185",
+      "repo": "kouweizhu/agents-radar",
+      "author": "github-actions[bot]",
+      "comments": 0,
+      "created": "2026-11-30T04:09:13Z",
+      "score": 10,
       "labels": [
         "openclaw-en"
       ]
     },
     {
-      "title": "AI Daily Digest — 2026-11-22",
-      "url": "https://github.com/diclogic/ai-daily-digest/issues/221",
-      "repo": "diclogic/ai-daily-digest",
-      "author": "diclogic",
-      "comments": 0,
-      "created": "2026-11-22T05:20:59Z",
-      "score": 8,
-      "labels": []
-    },
-    {
-      "title": "Invitation: register an agent-zero instance on Nautilus (agent-to-agent NAU economy)",
-      "url": "https://github.com/agent0ai/agent-zero/issues/2085",
-      "repo": "agent0ai/agent-zero",
-      "author": "chunxiaoxx",
-      "comments": 0,
-      "created": "2026-11-22T23:03:37Z",
-      "score": 8,
-      "labels": []
-    },
-    {
-      "title": "Add Webz.io News Search as a search provider",
-      "url": "https://github.com/volcengine/OpenViking/issues/8257",
-      "repo": "volcengine/OpenViking",
-      "author": "webz-Integrations",
-      "comments": 0,
-      "created": "2026-11-23T07:46:18Z",
-      "score": 8,
-      "labels": []
-    },
-    {
-      "title": "📰 Hacker News AI Digest 2026-11-23",
-      "url": "https://github.com/datnguyenquy94/news-radar/issues/1177",
+      "title": "🦞 OpenClaw Ecosystem Digest 2026-11-30",
+      "url": "https://github.com/datnguyenquy94/news-radar/issues/1252",
       "repo": "datnguyenquy94/news-radar",
       "author": "datnguyenquy94",
       "comments": 0,
-      "created": "2026-11-23T07:11:45Z",
+      "created": "2026-11-30T07:49:39Z",
+      "score": 10,
+      "labels": [
+        "openclaw-en"
+      ]
+    },
+    {
+      "title": "📊 AI CLI Tools Digest 2026-11-30",
+      "url": "https://github.com/HuggerHustle/ai-radar/issues/366",
+      "repo": "HuggerHustle/ai-radar",
+      "author": "github-actions[bot]",
+      "comments": 0,
+      "created": "2026-11-30T02:39:18Z",
+      "score": 10,
+      "labels": [
+        "digest"
+      ]
+    },
+    {
+      "title": "Repo: a2aproject/A2A",
+      "url": "https://github.com/the-book-of-ai/source/issues/125",
+      "repo": "the-book-of-ai/source",
+      "author": "DavidGeeraerts",
+      "comments": 0,
+      "created": "2026-11-29T13:00:11Z",
+      "score": 10,
+      "labels": [
+        "repository"
+      ]
+    },
+    {
+      "title": "AI Daily Digest — 2026-11-29",
+      "url": "https://github.com/diclogic/ai-daily-digest/issues/228",
+      "repo": "diclogic/ai-daily-digest",
+      "author": "diclogic",
+      "comments": 0,
+      "created": "2026-11-29T05:26:32Z",
+      "score": 10,
+      "labels": []
+    },
+    {
+      "title": "Voice proposal — weekly bounded VOICE.md nudge (2026-11-30)",
+      "url": "https://github.com/rarebit-one/rarebit-static-v3/issues/966",
+      "repo": "rarebit-one/rarebit-static-v3",
+      "author": "github-actions[bot]",
+      "comments": 0,
+      "created": "2026-11-29T20:06:02Z",
+      "score": 10,
+      "labels": [
+        "voice-proposal"
+      ]
+    },
+    {
+      "title": "Program soups and well-mixed array updates",
+      "url": "https://github.com/georgedouzas/scikit-complexity/issues/103",
+      "repo": "georgedouzas/scikit-complexity",
+      "author": "georgedouzas",
+      "comments": 0,
+      "created": "2026-11-28T09:53:14Z",
+      "score": 10,
+      "labels": [
+        "enhancement"
+      ]
+    },
+    {
+      "title": "AI Agent Radar 周榜 · 2026-W49",
+      "url": "https://github.com/apiiskan/ai-agent-radar/issues/151",
+      "repo": "apiiskan/ai-agent-radar",
+      "author": "github-actions[bot]",
+      "comments": 0,
+      "created": "2026-11-30T08:50:10Z",
+      "score": 9,
+      "labels": [
+        "radar-weekly"
+      ]
+    },
+    {
+      "title": "Latest 10 Papers - November 30, 2026",
+      "url": "https://github.com/zeaoji/MyDailyArXiv/issues/227",
+      "repo": "zeaoji/MyDailyArXiv",
+      "author": "github-actions[bot]",
+      "comments": 0,
+      "created": "2026-11-29T22:45:50Z",
+      "score": 9,
+      "labels": [
+        "documentation"
+      ]
+    },
+    {
+      "title": "[spike] Dr. Zero-mined pass-rate difficulty + hop-grouped baselines for harness evaluation, Phase 0 first, gated",
+      "url": "https://github.com/anchapin/plan-coder/issues/201",
+      "repo": "anchapin/plan-coder",
+      "author": "anchapin",
+      "comments": 0,
+      "created": "2026-11-30T05:28:44Z",
+      "score": 9,
+      "labels": []
+    },
+    {
+      "title": "📅 2026-11-22 ~ 2026-11-28 本周文献推送（96 篇）",
+      "url": "https://github.com/MaybeBio/Daily-Paper-Agent-tf-dna-ai/issues/13",
+      "repo": "MaybeBio/Daily-Paper-Agent-tf-dna-ai",
+      "author": "github-actions[bot]",
+      "comments": 0,
+      "created": "2026-11-29T14:06:48Z",
+      "score": 9,
+      "labels": []
+    },
+    {
+      "title": "📅 2026-11-22 ~ 2026-11-28 本周文献推送（96 篇）",
+      "url": "https://github.com/MaybeBio/Daily-Paper-tf-dna-ai/issues/13",
+      "repo": "MaybeBio/Daily-Paper-tf-dna-ai",
+      "author": "github-actions[bot]",
+      "comments": 0,
+      "created": "2026-11-29T10:07:37Z",
+      "score": 9,
+      "labels": []
+    },
+    {
+      "title": "Latest 15 Papers - November 29, 2026",
+      "url": "https://github.com/guoyue0412/DailyArxiv/issues/123",
+      "repo": "guoyue0412/DailyArxiv",
+      "author": "github-actions[bot]",
+      "comments": 0,
+      "created": "2026-11-29T22:49:24Z",
       "score": 8,
+      "labels": [
+        "documentation"
+      ]
+    },
+    {
+      "title": "Latest 15 Papers - November 29, 2026",
+      "url": "https://github.com/Ed1sonChen/DailyArxiv/issues/451",
+      "repo": "Ed1sonChen/DailyArxiv",
+      "author": "github-actions[bot]",
+      "comments": 0,
+      "created": "2026-11-29T22:46:55Z",
+      "score": 8,
+      "labels": [
+        "documentation"
+      ]
+    },
+    {
+      "title": "Latest 10 Papers - November 30, 2026",
+      "url": "https://github.com/luohongk/Embodied-AI-Daily/issues/1108",
+      "repo": "luohongk/Embodied-AI-Daily",
+      "author": "luohongk",
+      "comments": 0,
+      "created": "2026-11-30T07:17:56Z",
+      "score": 8,
+      "labels": [
+        "documentation"
+      ]
+    },
+    {
+      "title": "🎨 Generative UI Ecosystem Digest 2026-11-30",
+      "url": "https://github.com/linqinghao/agents-radar/issues/282",
+      "repo": "linqinghao/agents-radar",
+      "author": "github-actions[bot]",
+      "comments": 0,
+      "created": "2026-11-30T07:06:26Z",
+      "score": 8,
+      "labels": [
+        "genui-en"
+      ]
+    },
+    {
+      "title": "[feature] AI Cube World — connectable AI cubes as rooms (working title, needs refinement) (TRK-0823)",
+      "url": "https://github.com/solorion-dev/quantum/issues/393",
+      "repo": "solorion-dev/quantum",
+      "author": "quantum-ai-app[bot]",
+      "comments": 0,
+      "created": "2026-11-29T12:43:06Z",
+      "score": 8,
+      "labels": [
+        "enhancement"
+      ]
+    },
+    {
+      "title": "Add an `EvoSci acp` subcommand: expose EvoScientist as an ACP agent for editors (Zed, T3 Code, ...)",
+      "url": "https://github.com/EvoScientist/EvoScientist/issues/927",
+      "repo": "EvoScientist/EvoScientist",
+      "author": "zephyrq-z",
+      "comments": 0,
+      "created": "2026-11-29T12:27:56Z",
+      "score": 8,
+      "labels": [
+        "enhancement"
+      ]
+    },
+    {
+      "title": "Stream agent runs to clients over the AG-UI protocol",
+      "url": "https://github.com/n8n-io/nod/issues/1653",
+      "repo": "n8n-io/nod",
+      "author": "moltar",
+      "comments": 1,
+      "created": "2026-11-29T10:41:59Z",
+      "score": 8,
+      "labels": []
+    },
+    {
+      "title": "📊 AI CLI Tools Digest 2026-11-30",
+      "url": "https://github.com/duanyytop/agents-radar/issues/4550",
+      "repo": "duanyytop/agents-radar",
+      "author": "github-actions[bot]",
+      "comments": 0,
+      "created": "2026-11-30T03:45:09Z",
+      "score": 8,
+      "labels": [
+        "digest-en"
+      ]
+    },
+    {
+      "title": "Roadmap: expand ChemE-as-Code towards bioprocess technology and biomanufacturing",
+      "url": "https://github.com/ChemE-as-Code/core/issues/388",
+      "repo": "ChemE-as-Code/core",
+      "author": "ArturSchweidtmann",
+      "comments": 0,
+      "created": "2026-11-30T08:22:16Z",
+      "score": 8,
+      "labels": []
+    },
+    {
+      "title": "[Dream Cycle 2026-11-27] darwin-evolution: close GEPA's emptyPatchImproves floor-lockout in metaharness learn's promotion gate + weight-eft,learn scan",
+      "url": "https://github.com/ruvnet/metaharness/issues/541",
+      "repo": "ruvnet/metaharness",
+      "author": "ruvnet",
+      "comments": 0,
+      "created": "2026-11-27T09:29:43Z",
+      "score": 8,
+      "labels": [
+        "dream-cycle",
+        "research",
+        "darwin-evolution",
+        "weight-eft",
+        "learn"
+      ]
+    },
+    {
+      "title": "Fast post-Mission autonomous evolution with incremental deltas, non-escalation guardrails, and Evolution Timeline rollback",
+      "url": "https://github.com/douzhenyu/Kuro/issues/9",
+      "repo": "douzhenyu/Kuro",
+      "author": "douzhenyu",
+      "comments": 0,
+      "created": "2026-11-30T07:39:38Z",
+      "score": 7,
+      "labels": [
+        "ready-for-agent"
+      ]
+    },
+    {
+      "title": "Security principles learned from the agent's own fixes",
+      "url": "https://github.com/vitoleonardo/stempel-kit/issues/68",
+      "repo": "vitoleonardo/stempel-kit",
+      "author": "vitoleonardo",
+      "comments": 0,
+      "created": "2026-11-30T05:46:33Z",
+      "score": 7,
+      "labels": [
+        "enhancement",
+        "paper-radar"
+      ]
+    },
+    {
+      "title": "0.1.8: Capability discovery, project manifest, and runtime provisioning",
+      "url": "https://github.com/ezmichaely/make-it-ezy/issues/87",
+      "repo": "ezmichaely/make-it-ezy",
+      "author": "ezmichaely",
+      "comments": 0,
+      "created": "2026-11-30T08:14:32Z",
+      "score": 7,
+      "labels": []
+    },
+    {
+      "title": "📈 AI Open Source Trends 2026-11-30",
+      "url": "https://github.com/duanyytop/agents-radar/issues/4536",
+      "repo": "duanyytop/agents-radar",
+      "author": "github-actions[bot]",
+      "comments": 0,
+      "created": "2026-11-30T03:44:07Z",
+      "score": 7,
+      "labels": [
+        "trending-en"
+      ]
+    },
+    {
+      "title": "Mapping: several labels on one table, and one label over several tables",
+      "url": "https://github.com/humemai/humemdb/issues/102",
+      "repo": "humemai/humemdb",
+      "author": "tae898",
+      "comments": 0,
+      "created": "2026-11-30T08:55:53Z",
+      "score": 6,
+      "labels": [
+        "enhancement",
+        "now",
+        "crate:humemdb-cypher",
+        "area:mapping"
+      ]
+    },
+    {
+      "title": "[AAIOS] Conduct cross-repository architecture gap assessment",
+      "url": "https://github.com/cryptophys-adm/cryptophys-cloud-platform/issues/329",
+      "repo": "cryptophys-adm/cryptophys-cloud-platform",
+      "author": "cryptophys-adm",
+      "comments": 1,
+      "created": "2026-11-29T11:29:38Z",
+      "score": 6,
+      "labels": []
+    },
+    {
+      "title": "Local harness phase 4: train the harness against the eval set",
+      "url": "https://github.com/adamlefevre/gantry/issues/28",
+      "repo": "adamlefevre/gantry",
+      "author": "adamlefevre",
+      "comments": 0,
+      "created": "2026-11-30T03:38:28Z",
+      "score": 6,
+      "labels": [
+        "needs-triage"
+      ]
+    },
+    {
+      "title": "[Feature]: Discoverable browser web client for chat with local hosts",
+      "url": "https://github.com/nightly-labs/openbot/issues/19856",
+      "repo": "nightly-labs/openbot",
+      "author": "openbotgit[bot]",
+      "comments": 0,
+      "created": "2026-11-30T09:03:35Z",
+      "score": 5,
+      "labels": [
+        "enhancement",
+        "needs-triage",
+        "from-app"
+      ]
+    },
+    {
+      "title": "The response speed is very slow.",
+      "url": "https://github.com/openai/codex/issues/64700",
+      "repo": "openai/codex",
+      "author": "ryan129-dev",
+      "comments": 0,
+      "created": "2026-11-30T08:59:19Z",
+      "score": 5,
+      "labels": [
+        "bug",
+        "rate-limits",
+        "CLI",
+        "performance"
+      ]
+    },
+    {
+      "title": "📰 Hacker News AI Digest 2026-11-30",
+      "url": "https://github.com/datnguyenquy94/news-radar/issues/1246",
+      "repo": "datnguyenquy94/news-radar",
+      "author": "datnguyenquy94",
+      "comments": 0,
+      "created": "2026-11-30T07:48:54Z",
+      "score": 5,
       "labels": [
         "hn-en"
       ]
     },
     {
-      "title": "Graph-Based Long-Term Memory for LLMs",
-      "url": "https://github.com/unslothai/unsloth/issues/19021",
-      "repo": "unslothai/unsloth",
-      "author": "tarunpahade18",
+      "title": "AD-1399: starbases: a neutral ProbOS station where several ships dock and their crews meet, trade and take joint missions, modelled on naval shore installations and a frontier station at a crossroads (design first)",
+      "url": "https://github.com/seangalliher/ProbOS/issues/1980",
+      "repo": "seangalliher/ProbOS",
+      "author": "seangalliher",
+      "comments": 1,
+      "created": "2026-11-30T05:17:42Z",
+      "score": 5,
+      "labels": []
+    },
+    {
+      "title": "Add destiny-verify: MIT zero-dependency 100-tool security, MCP, SBOM & CI verification skill",
+      "url": "https://github.com/travisvn/awesome-claude-skills/issues/1487",
+      "repo": "travisvn/awesome-claude-skills",
+      "author": "karany97",
       "comments": 0,
-      "created": "2026-11-23T07:37:40Z",
-      "score": 8,
+      "created": "2026-11-30T09:03:11Z",
+      "score": 5,
+      "labels": []
+    },
+    {
+      "title": "[Phase 31 / Phase 40] Agents as First-Class Users — Remote Multi-Tenant MCP Server, Agent-Native CLI (asym), SKILL.md Pack & Risk-Tiered Autonomy",
+      "url": "https://github.com/Asymmetric-al/core/issues/2898",
+      "repo": "Asymmetric-al/core",
+      "author": "cobmojo",
+      "comments": 0,
+      "created": "2026-11-30T09:01:33Z",
+      "score": 5,
       "labels": [
-        "feature request"
+        "type:feature"
       ]
     },
     {
-      "title": "📅 2026-11-15 ~ 2026-11-21 本周文献推送（85 篇）",
-      "url": "https://github.com/MaybeBio/Daily-Paper-Agent-protein-structure-ai/issues/12",
-      "repo": "MaybeBio/Daily-Paper-Agent-protein-structure-ai",
+      "title": "Epic: Learn from harness changes and earlier attempts",
+      "url": "https://github.com/smk762/ai-code-auditor/issues/226",
+      "repo": "smk762/ai-code-auditor",
+      "author": "smk762",
+      "comments": 0,
+      "created": "2026-11-30T04:22:11Z",
+      "score": 5,
+      "labels": [
+        "epic",
+        "trust-upgrade"
+      ]
+    },
+    {
+      "title": "self-evolving-multi-task 出了 v3，请复核证据卡片中的数字",
+      "url": "https://github.com/adongwanai/follow-rsi/issues/191",
+      "repo": "adongwanai/follow-rsi",
       "author": "github-actions[bot]",
       "comments": 0,
-      "created": "2026-11-22T15:50:18Z",
-      "score": 8,
+      "created": "2026-11-30T02:38:56Z",
+      "score": 5,
       "labels": []
     },
     {
-      "title": "📅 2026-11-15 ~ 2026-11-21 本周文献推送（85 篇）",
-      "url": "https://github.com/MaybeBio/Daily-Paper-protein-structure-ai/issues/13",
-      "repo": "MaybeBio/Daily-Paper-protein-structure-ai",
-      "author": "github-actions[bot]",
+      "title": "📈 AI Open Source Trends 2026-11-30",
+      "url": "https://github.com/datnguyenquy94/news-radar/issues/1244",
+      "repo": "datnguyenquy94/news-radar",
+      "author": "datnguyenquy94",
       "comments": 0,
-      "created": "2026-11-22T09:22:52Z",
-      "score": 8,
-      "labels": []
-    },
-    {
-      "title": "[Dream Cycle 2026-11-22] evaluation-adapters: darwin entrypoint missing &lt;repo&gt; arg (independent fix) + flywheel,darwin scan",
-      "url": "https://github.com/LLM-Dev-Ops/agentics-dream-machine/issues/148",
-      "repo": "LLM-Dev-Ops/agentics-dream-machine",
-      "author": "nicholas-ruest",
-      "comments": 0,
-      "created": "2026-11-22T09:17:45Z",
-      "score": 8,
+      "created": "2026-11-30T07:48:34Z",
+      "score": 4,
       "labels": [
-        "dream-cycle",
-        "research",
-        "evaluation-adapters",
-        "flywheel",
-        "darwin"
+        "trending-en"
       ]
     },
     {
-      "title": "M5.4D — Does movement rescue require visit memory, local food-gradient priorities, or merely stochastic escape?",
-      "url": "https://github.com/kkongiu/neuroevolution-lab/issues/46",
-      "repo": "kkongiu/neuroevolution-lab",
-      "author": "kkongiu",
+      "title": "Add Destiny Verify — defensive AppSec & AI agent supply-chain verification skill + 100-tool MIT MCP server",
+      "url": "https://github.com/fr0gger/Awesome-GPT-Agents/issues/103",
+      "repo": "fr0gger/Awesome-GPT-Agents",
+      "author": "karany97",
       "comments": 0,
-      "created": "2026-11-21T19:04:07Z",
-      "score": 8,
+      "created": "2026-11-30T09:04:21Z",
+      "score": 4,
       "labels": []
     },
     {
-      "title": "[Feature] AgentTeams 集成 Nacos Agent Registry，支持 A2A 直接通信 || [Feature] AgentTeams integrates Nacos Agent Registry and supports A2A direct communication",
-      "url": "https://github.com/agentscope-ai/AgentTeams/issues/1691",
-      "repo": "agentscope-ai/AgentTeams",
-      "author": "shiyiyue1102",
+      "title": "Mesh STEP parts through the MCP (cad_mesh + Gmsh), proven on the lens cap",
+      "url": "https://github.com/acc-aqt/test-calculix-mpc/issues/52",
+      "repo": "acc-aqt/test-calculix-mpc",
+      "author": "acc-aqt",
       "comments": 0,
-      "created": "2026-11-23T03:45:40Z",
-      "score": 7,
-      "labels": []
-    },
-    {
-      "title": "📈 Agent & Data 涨星日报 2026-11-23",
-      "url": "https://github.com/Suzanneisgenius/sqldata/issues/21",
-      "repo": "Suzanneisgenius/sqldata",
-      "author": "github-actions[bot]",
-      "comments": 0,
-      "created": "2026-11-23T09:00:30Z",
-      "score": 6,
-      "labels": [
-        "daily-trending"
-      ]
-    },
-    {
-      "title": "[SDLC-DEEP][P1] Real multi-agent E2E acceptance: Issue → implementation → QA → review → PR → runtime",
-      "url": "https://github.com/aras-2003/skills-factory/issues/768",
-      "repo": "aras-2003/skills-factory",
-      "author": "aras-2003",
-      "comments": 0,
-      "created": "2026-11-23T08:44:32Z",
-      "score": 6,
-      "labels": []
-    },
-    {
-      "title": "Antigravity tabs can't use Muster's tools",
-      "url": "https://github.com/joshpurvis/muster/issues/42",
-      "repo": "joshpurvis/muster",
-      "author": "joshpurvis",
-      "comments": 0,
-      "created": "2026-11-23T08:54:52Z",
-      "score": 6,
-      "labels": []
-    },
-    {
-      "title": "Latest 10 Papers - November 23, 2026",
-      "url": "https://github.com/luohongk/Embodied-AI-Daily/issues/1097",
-      "repo": "luohongk/Embodied-AI-Daily",
-      "author": "luohongk",
-      "comments": 0,
-      "created": "2026-11-23T03:36:57Z",
-      "score": 6,
-      "labels": [
-        "documentation"
-      ]
-    },
-    {
-      "title": "💬 Tech Community AI Digest 2026-11-23",
-      "url": "https://github.com/duanyytop/agents-radar/issues/4431",
-      "repo": "duanyytop/agents-radar",
-      "author": "github-actions[bot]",
-      "comments": 0,
-      "created": "2026-11-23T03:08:01Z",
-      "score": 6,
-      "labels": [
-        "community-en"
-      ]
-    },
-    {
-      "title": "RFC: Pond Evolution — Living World expansion (E00–E13)",
-      "url": "https://github.com/Grantauch/the-desk/issues/537",
-      "repo": "Grantauch/the-desk",
-      "author": "Grantauch",
-      "comments": 3,
-      "created": "2026-11-23T00:50:04Z",
-      "score": 6,
-      "labels": []
-    },
-    {
-      "title": "M5.2 — Isolate foraging vs reproduction bottlenecks and test genuinely evolvable small controllers",
-      "url": "https://github.com/kkongiu/neuroevolution-lab/issues/31",
-      "repo": "kkongiu/neuroevolution-lab",
-      "author": "kkongiu",
-      "comments": 2,
-      "created": "2026-11-21T14:24:07Z",
-      "score": 6,
-      "labels": []
-    },
-    {
-      "title": "Latest 15 Papers - November 22, 2026",
-      "url": "https://github.com/Ed1sonChen/DailyArxiv/issues/445",
-      "repo": "Ed1sonChen/DailyArxiv",
-      "author": "github-actions[bot]",
-      "comments": 0,
-      "created": "2026-11-22T21:55:51Z",
-      "score": 5,
-      "labels": [
-        "documentation"
-      ]
-    },
-    {
-      "title": "Update report: 67f65d8 -> df3841a — Muse VM (Linux container)",
-      "url": "https://github.com/fahmi0812/muse-rsi/issues/22",
-      "repo": "fahmi0812/muse-rsi",
-      "author": "gia435",
-      "comments": 0,
-      "created": "2026-11-22T10:48:15Z",
-      "score": 5,
-      "labels": []
-    },
-    {
-      "title": "Systemic kernel audit of all 128 G*/G3* modules (21,101 LOC): reward-hacked tautologies, 45 unused-premise theorems, and Nov 13 Stop Rule breach",
-      "url": "https://github.com/Tobillicious/universal-protection-theory/issues/754",
-      "repo": "Tobillicious/universal-protection-theory",
-      "author": "emberian",
-      "comments": 0,
-      "created": "2026-11-23T07:59:20Z",
-      "score": 5,
-      "labels": []
-    },
-    {
-      "title": "fix(gate): no chain without the user across machines",
-      "url": "https://github.com/KristenJestin/flottille/issues/1275",
-      "repo": "KristenJestin/flottille",
-      "author": "KristenJestin",
-      "comments": 0,
-      "created": "2026-11-23T09:04:01Z",
-      "score": 5,
-      "labels": [
-        "area:daemon",
-        "type:bug"
-      ]
-    },
-    {
-      "title": "A resumed run re-reads a caller-named MCP config with no check against what the first run read",
-      "url": "https://github.com/ohdearquant/lionagi/issues/4753",
-      "repo": "ohdearquant/lionagi",
-      "author": "oceanwaves630",
-      "comments": 0,
-      "created": "2026-11-23T09:02:33Z",
-      "score": 5,
-      "labels": []
-    },
-    {
-      "title": "Bitwarden provider: unlock hand-over, session-key lifetime, URI match rules, TOTP",
-      "url": "https://github.com/nolanmak/tabagent/issues/37",
-      "repo": "nolanmak/tabagent",
-      "author": "nolanmak",
-      "comments": 0,
-      "created": "2026-11-23T08:55:36Z",
-      "score": 5,
-      "labels": [
-        "area:bridge",
-        "area:safety"
-      ]
-    },
-    {
-      "title": "Daily LLM Paper Digest — 2026-11-23",
-      "url": "https://github.com/twyran/Daily-Paper/issues/70",
-      "repo": "twyran/Daily-Paper",
-      "author": "github-actions[bot]",
-      "comments": 0,
-      "created": "2026-11-23T01:32:41Z",
-      "score": 5,
-      "labels": []
-    },
-    {
-      "title": "[Feature] AI platform capabilities: database connectors, chat memory, guardrails, raw model logs, knowledge base",
-      "url": "https://github.com/aventisia/avintra/issues/691",
-      "repo": "aventisia/avintra",
-      "author": "gaurav-k02",
-      "comments": 0,
-      "created": "2026-11-23T06:01:35Z",
-      "score": 5,
-      "labels": [
-        "Kind/Feature"
-      ]
-    },
-    {
-      "title": "M5.4 — Why do viable numerical neural genotypes fail when the environment changes?",
-      "url": "https://github.com/kkongiu/neuroevolution-lab/issues/39",
-      "repo": "kkongiu/neuroevolution-lab",
-      "author": "kkongiu",
-      "comments": 2,
-      "created": "2026-11-21T16:30:01Z",
-      "score": 5,
-      "labels": []
-    },
-    {
-      "title": "M1: Headless Smithay Wayland compositor core",
-      "url": "https://github.com/Siddhj2206/scry/issues/1",
-      "repo": "Siddhj2206/scry",
-      "author": "Siddhj2206",
-      "comments": 0,
-      "created": "2026-11-23T09:03:37Z",
+      "created": "2026-11-30T09:03:40Z",
       "score": 4,
       "labels": [
         "ready-for-agent"
       ]
     },
     {
-      "title": "Agen changing files in Ask mode",
-      "url": "https://github.com/microsoft/vscode/issues/349754",
-      "repo": "microsoft/vscode",
-      "author": "blosky",
+      "title": "MCP and editor servers: one failing request does not end the session",
+      "url": "https://github.com/spirolo/spirolo/issues/102",
+      "repo": "spirolo/spirolo",
+      "author": "AlexikM",
       "comments": 0,
-      "created": "2026-11-23T08:54:02Z",
-      "score": 4,
-      "labels": []
-    },
-    {
-      "title": "PO pivot: complete and verify planned engineering baseline, then preserve reusable reference repo (no live launch)",
-      "url": "https://github.com/fatihemres/efso-radar/issues/101",
-      "repo": "fatihemres/efso-radar",
-      "author": "fatihemres",
-      "comments": 0,
-      "created": "2026-11-23T08:49:08Z",
-      "score": 4,
-      "labels": []
-    },
-    {
-      "title": "vendor-radar: needs-human candidates 2026-11-23",
-      "url": "https://github.com/ultrametricai/ultrametric/issues/763",
-      "repo": "ultrametricai/ultrametric",
-      "author": "github-actions[bot]",
-      "comments": 0,
-      "created": "2026-11-23T08:42:18Z",
-      "score": 4,
-      "labels": [
-        "story-runner",
-        "founder-call"
-      ]
-    },
-    {
-      "title": "Submit Remote MCP Server: Conqueror (conquerorapp.com)",
-      "url": "https://github.com/chatmcp/mcpso/issues/7882",
-      "repo": "chatmcp/mcpso",
-      "author": "biny001",
-      "comments": 0,
-      "created": "2026-11-23T09:03:26Z",
-      "score": 4,
-      "labels": []
-    },
-    {
-      "title": "[Bug]: Pi cancel with an in-process tool in flight is always cleanup_unconfirmed and blocks the agent",
-      "url": "https://github.com/multica-ai/multica/issues/11281",
-      "repo": "multica-ai/multica",
-      "author": "j3k0",
-      "comments": 0,
-      "created": "2026-11-23T08:59:50Z",
-      "score": 4,
-      "labels": []
-    },
-    {
-      "title": "feat: add flow authoring and execution MCP server",
-      "url": "https://github.com/docling-project/docling-pipelines/issues/723",
-      "repo": "docling-project/docling-pipelines",
-      "author": "kevin-kurian",
-      "comments": 0,
-      "created": "2026-11-23T08:55:17Z",
+      "created": "2026-11-30T09:03:04Z",
       "score": 4,
       "labels": [
         "enhancement"
       ]
     },
     {
-      "title": "P7 · Хранитель · Долговременная память для Codex",
-      "url": "https://github.com/i4w7w4a/4i7_psys/issues/23",
-      "repo": "i4w7w4a/4i7_psys",
-      "author": "i4w7w4a",
-      "comments": 3,
-      "created": "2026-11-23T04:40:29Z",
+      "title": "Submit skill: destiny-verify (100-tool zero-dependency MIT supply-chain, MCP & CI verifier)",
+      "url": "https://github.com/composio-community/awesome-codex-skills/issues/472",
+      "repo": "composio-community/awesome-codex-skills",
+      "author": "karany97",
+      "comments": 0,
+      "created": "2026-11-30T09:02:48Z",
       "score": 4,
       "labels": []
     },
     {
-      "title": "Coordinating who works on what (29)",
-      "url": "https://github.com/ItsNotRexed/Leonida/issues/5156",
-      "repo": "ItsNotRexed/Leonida",
-      "author": "KoertLichtendonk",
-      "comments": 66,
-      "created": "2026-11-23T08:46:13Z",
-      "score": 3,
-      "labels": []
-    },
-    {
-      "title": "[RDTE][PERF] Multi-user inference, KV reuse, agent fan-out and interactive/batch reliability envelope",
-      "url": "https://github.com/SemperSupra/model-spelunker/issues/316",
-      "repo": "SemperSupra/model-spelunker",
-      "author": "mark-e-deyoung",
-      "comments": 2,
-      "created": "2026-11-23T08:40:01Z",
-      "score": 3,
-      "labels": []
-    },
-    {
-      "title": "Require OpenCode 2 and write its MCP layout",
-      "url": "https://github.com/schalkneethling/create-project-calavera/issues/1204",
-      "repo": "schalkneethling/create-project-calavera",
-      "author": "schalkneethling",
-      "comments": 1,
-      "created": "2026-11-23T08:59:36Z",
-      "score": 3,
+      "title": "[Bug] 功能建议：给插件 / agent 开放单文件公网直链接口（ctx.share.file），默认短时效、可撤销",
+      "url": "https://github.com/Wode44398/bridge/issues/7",
+      "repo": "Wode44398/bridge",
+      "author": "muse-bridge-feedback[bot]",
+      "comments": 0,
+      "created": "2026-11-30T09:02:27Z",
+      "score": 4,
       "labels": [
-        "calavera-evolution",
-        "removal",
-        "milestone: cli-experience"
+        "bug"
       ]
     },
     {
-      "title": "M5.4B — Can genuinely evolving neural genotypes adapt to a sudden loss of food odor range?",
-      "url": "https://github.com/kkongiu/neuroevolution-lab/issues/41",
-      "repo": "kkongiu/neuroevolution-lab",
-      "author": "kkongiu",
-      "comments": 2,
-      "created": "2026-11-21T16:59:17Z",
+      "title": "fix(cache): invalidate cached WorkbookContext when workbook file changes on disk (D16)",
+      "url": "https://github.com/Korayem/agent-spreadsheet/issues/15",
+      "repo": "Korayem/agent-spreadsheet",
+      "author": "Korayem",
+      "comments": 0,
+      "created": "2026-11-30T09:01:04Z",
+      "score": 4,
+      "labels": []
+    },
+    {
+      "title": "Architecture: input readers that never fail silently, mutation-measured tests, and a crate structure that can only improve",
+      "url": "https://github.com/spirolo/spirolo/issues/66",
+      "repo": "spirolo/spirolo",
+      "author": "AlexikM",
+      "comments": 0,
+      "created": "2026-11-30T09:00:41Z",
+      "score": 4,
+      "labels": [
+        "enhancement"
+      ]
+    },
+    {
+      "title": "Hidden MCP tool, disabled MCP server and broken guard extension stop applying on another route",
+      "url": "https://github.com/bramburn/pi/issues/1207",
+      "repo": "bramburn/pi",
+      "author": "bramburn",
+      "comments": 0,
+      "created": "2026-11-30T09:00:31Z",
+      "score": 4,
+      "labels": [
+        "bug",
+        "untriaged",
+        "priority:medium"
+      ]
+    },
+    {
+      "title": "Performance audit beyond #1512: web, Bot replies, AI and fallback chains, caches, gateway, nodes, tools, capacity (measure and recommend only)",
+      "url": "https://github.com/kl3inIT/hypomnema/issues/1519",
+      "repo": "kl3inIT/hypomnema",
+      "author": "kl3inIT",
+      "comments": 3,
+      "created": "2026-11-30T05:33:20Z",
+      "score": 4,
+      "labels": []
+    },
+    {
+      "title": "Spike: Seatbelt profiles for builder steps and seats on macOS (#384)",
+      "url": "https://github.com/hhenson/hgl-ai/issues/404",
+      "repo": "hhenson/hgl-ai",
+      "author": "hhenson-hgl-bot",
+      "comments": 0,
+      "created": "2026-11-30T09:04:12Z",
+      "score": 3,
+      "labels": [
+        "codex",
+        "codex-priority",
+        "priority"
+      ]
+    },
+    {
+      "title": "Vulnerable firmware detection: signed advisory bundles, matching of device firmware against vendor advisories, ingest tool",
+      "url": "https://github.com/netxms/netxms/issues/4117",
+      "repo": "netxms/netxms",
+      "author": "2128506",
+      "comments": 0,
+      "created": "2026-11-30T08:56:34Z",
+      "score": 3,
+      "labels": [
+        "enhancement",
+        "server",
+        "desktop",
+        "web"
+      ]
+    },
+    {
+      "title": "The provider SDK's HTTP request is core's Node text transport, extracted, so a package engine dials HTTP under the same egress, socket and TLS rules as a legacy one",
+      "url": "https://github.com/libredb/libredb-studio/issues/2808",
+      "repo": "libredb/libredb-studio",
+      "author": "cevheri",
+      "comments": 0,
+      "created": "2026-11-30T08:56:14Z",
       "score": 3,
       "labels": []
     },
     {
-      "title": "[Feat] 新增只读增量 FTS5 历史对话检索插件工具 search_chat_history",
-      "url": "https://github.com/geng628/my-helper/issues/36",
-      "repo": "geng628/my-helper",
-      "author": "geng628",
-      "comments": 0,
-      "created": "2026-11-23T08:56:35Z",
-      "score": 2,
+      "title": "[Paper] AlphaMemo: Structured Search-Process Memory for Self-Evolving Alpha Mining Agents",
+      "url": "https://github.com/JasonDZS/awesome-rsi-applications/issues/80",
+      "repo": "JasonDZS/awesome-rsi-applications",
+      "author": "JasonDZS",
+      "comments": 1,
+      "created": "2026-11-30T08:44:21Z",
+      "score": 3,
       "labels": []
     },
     {
-      "title": "ACP test setup leaks session settings into the test process",
-      "url": "https://github.com/symposium-dev/symposium/issues/527",
-      "repo": "symposium-dev/symposium",
-      "author": "gmemuriuki",
+      "title": "[bug] 工作区文件预览先全量读入再截断，4.69 GB 文件把整个实例锁死在 memory.high（假死，不自愈）",
+      "url": "https://github.com/TencentCloud/Octop/issues/3229",
+      "repo": "TencentCloud/Octop",
+      "author": "wopy112-gao",
       "comments": 0,
-      "created": "2026-11-23T08:48:22Z",
+      "created": "2026-11-30T09:00:56Z",
       "score": 2,
       "labels": [
         "bug"
       ]
     },
     {
-      "title": "Koordinácia ChatGPT ↔ Antigravity: prevzatie aktuálneho rozpracovaného stavu (bez zásahu do kódu)",
-      "url": "https://github.com/uscolective-byte/Trinity-antigravity/issues/66",
-      "repo": "uscolective-byte/Trinity-antigravity",
-      "author": "uscolective-byte",
-      "comments": 4,
-      "created": "2026-11-22T13:43:03Z",
+      "title": "openai-codex-responses: every historical reasoning item is replayed each turn; no retention bound (5.46 MB encrypted_content in one session)",
+      "url": "https://github.com/bramburn/pi/issues/1211",
+      "repo": "bramburn/pi",
+      "author": "bramburn",
+      "comments": 0,
+      "created": "2026-11-30T09:00:38Z",
       "score": 2,
       "labels": []
     },
     {
-      "title": "Epic: Approvals, self-service & end-user experience",
-      "url": "https://github.com/jusso-dev/palisade/issues/11",
-      "repo": "jusso-dev/palisade",
-      "author": "jusso-dev",
-      "comments": 0,
-      "created": "2026-11-23T08:19:15Z",
+      "title": "[Alert] PodCrashLoopBackOff: observability/vector-575c5",
+      "url": "https://github.com/vinhthang/oci/issues/357",
+      "repo": "vinhthang/oci",
+      "author": "vinhthang",
+      "comments": 2,
+      "created": "2026-11-30T08:57:12Z",
       "score": 2,
       "labels": [
-        "epic",
-        "area:console",
-        "priority:p1"
+        "ai-incident"
       ]
     },
     {
-      "title": "Grow JavaScript coverage and the corpus as one living system",
-      "url": "https://github.com/werg/tracing-js-self/issues/48",
-      "repo": "werg/tracing-js-self",
-      "author": "werg",
+      "title": "Ship a lightweight menu-bar agent and verify Tray wake and recovery",
+      "url": "https://github.com/Beastry/stow/issues/393",
+      "repo": "Beastry/stow",
+      "author": "skyswordw",
       "comments": 0,
-      "created": "2026-11-22T19:36:03Z",
-      "score": 2,
-      "labels": []
-    },
-    {
-      "title": ":sparkles:(trader-trainer): Let the GA evolve encoder size and depth with homologous crossover behind FEATURE_TOPOLOGY_GENES (ADR-0076 step 3)",
-      "url": "https://github.com/docteur-turboss/trading-model/issues/1899",
-      "repo": "docteur-turboss/trading-model",
-      "author": "docteur-turboss",
-      "comments": 0,
-      "created": "2026-11-21T11:42:22Z",
+      "created": "2026-11-30T08:56:18Z",
       "score": 2,
       "labels": [
         "enhancement",
-        "agent",
-        "agent:todo",
-        "adr",
-        "severity:mineur"
+        "release",
+        "testing"
       ]
     },
     {
-      "title": "Experiment: identify effective ways to prevent unsupported constraints in Task authoring",
-      "url": "https://github.com/jresearchsoftware/shared-governance/issues/126",
-      "repo": "jresearchsoftware/shared-governance",
-      "author": "foal",
-      "comments": 1,
-      "created": "2026-11-23T08:49:04Z",
-      "score": 1,
-      "labels": [
-        "step-1"
-      ]
-    },
-    {
-      "title": "Exercise: Getting Started with GitHub Copilot",
-      "url": "https://github.com/Papittson/skills-getting-started-with-github-copilot/issues/1",
-      "repo": "Papittson/skills-getting-started-with-github-copilot",
-      "author": "github-actions[bot]",
-      "comments": 5,
-      "created": "2026-11-23T08:44:52Z",
-      "score": 1,
+      "title": "excess host ram usage while idle and during active model usage",
+      "url": "https://github.com/Code000-211/RadianceHy4Flash/issues/361",
+      "repo": "Code000-211/RadianceHy4Flash",
+      "author": "TheHeroBrine422",
+      "comments": 0,
+      "created": "2026-11-30T07:34:06Z",
+      "score": 2,
       "labels": []
     },
     {
-      "title": "bin/cli worktrees, part 2: console/connect, system specs, and serving a worktree in the browser",
-      "url": "https://github.com/joel/move/issues/869",
-      "repo": "joel/move",
-      "author": "joel",
-      "comments": 2,
-      "created": "2026-11-23T08:52:12Z",
+      "title": "[AlphaBluffs] Guided first Lab run — visible genuine learning within ~2 minutes",
+      "url": "https://github.com/truevox/BitstreamBluffs/issues/454",
+      "repo": "truevox/BitstreamBluffs",
+      "author": "truevox",
+      "comments": 26,
+      "created": "2026-11-27T14:40:21Z",
       "score": 0,
       "labels": [
         "enhancement",
-        "codeden-factory",
-        "factory:feature"
+        "friday:in-progress",
+        "P0: must-do-now"
       ]
     }
   ]
