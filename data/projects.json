@@ -1629,6 +1629,19 @@
     "stars": 207
   },
   {
+    "name": "AI-Driven Dev",
+    "repo": "ai-driven-dev/framework",
+    "description": "AI-Driven Development framework that helps engineering teams go from idea to draft pull request. It applies harness engineering to carry project context and standardize delivery across AI coding tools in new and legacy codebases.",
+    "category": "coding",
+    "maintainer": "ai-driven-dev",
+    "tags": [
+      "coding-agent",
+      "harness-engineering",
+      "open-source"
+    ],
+    "stars": 608
+  },
+  {
     "name": "Kongnitive EdgeMCP",
     "repo": "Kongnitive/Kongnitive-ESP32-Harness",
     "description": "ESP32 MCP server with an embedded Lua runtime for agents to update SPIFFS device scripts, switch Lua dependency bindings, restart the VM, inspect logs, and manage firmware OTA.",
