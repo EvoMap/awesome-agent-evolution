@@ -1204,7 +1204,7 @@
   {
     "name": "ChatLab",
     "repo": "ChatLab/ChatLab",
-    "description": "Rediscover your social memories with local, AI-powered analysis. 本地化的聊天记录分析工具，通过 AI Agent 回顾你的社交记忆。",
+    "description": "Rediscover your social memories with local, AI-powered analysis. \u672c\u5730\u5316\u7684\u804a\u5929\u8bb0\u5f55\u5206\u6790\u5de5\u5177\uff0c\u901a\u8fc7 AI Agent \u56de\u987e\u4f60\u7684\u793e\u4ea4\u8bb0\u5fc6\u3002",
     "category": "memory",
     "maintainer": "ChatLab",
     "tags": [
@@ -1372,7 +1372,7 @@
   {
     "name": "agent-device",
     "repo": "callstack/agent-device",
-    "description": "CLI that lets AI agents drive real iOS and Android devices — taps, text input, screenshots, and app control for mobile automation.",
+    "description": "CLI that lets AI agents drive real iOS and Android devices \u2014 taps, text input, screenshots, and app control for mobile automation.",
     "category": "embodied",
     "maintainer": "callstack",
     "tags": [
@@ -1692,5 +1692,19 @@
       "walk-forward"
     ],
     "stars": 648
+  },
+  {
+    "name": "nib",
+    "repo": "getnib/nib",
+    "description": "Single-file Rust AI agent kernel where the model edits its own transcript.json and agents rewrite executable .nib/bin/ swarm scripts live without recompiling.",
+    "category": "evolution",
+    "maintainer": "getnib",
+    "tags": [
+      "rust",
+      "self-modifying",
+      "multi-agent",
+      "harness"
+    ],
+    "stars": 0
   }
 ]
