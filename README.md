@@ -59,6 +59,7 @@ Projects focused on enabling AI agents to evolve, learn, and improve autonomousl
 - [**SEAgent**](https://github.com/SunzeY/SEAgent#readme) - Self-Evolving Computer Use Agent with Autonomous Learning from Experience. by [@SunzeY](https://github.com/SunzeY) (264 stars)
 - [**AgentDescent**](https://github.com/Birfy/agentdescent#readme) - Parallel, asynchronous optimizer for self-evolving agents: workers propose diffs to a shared library of skills, prompts and harnesses, and an aggregator resolves conflicts and accepts merges on a Beta posterior over held-out reward. by [@Birfy](https://github.com/Birfy) (15 stars)
 - [**EVA**](https://github.com/arturkorb3/eva-evolutional-agent#readme) - Experimental Docker-sandboxed self-evolving agent with candidate-release tests, supervisor and kernel gates, and an auditable promotion and rollback ledger. by [@arturkorb3](https://github.com/arturkorb3) (3 stars)
+- [**nib**](https://github.com/getnib/nib#readme) - Single-file Rust AI agent kernel where the model edits its own transcript.json and agents rewrite executable .nib/bin/ swarm scripts live without recompiling. by [@getnib](https://github.com/getnib) (0 stars)
 <!-- /AUTOGEN:evolution -->
 
 ## Memory Systems
