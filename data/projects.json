@@ -1692,5 +1692,18 @@
       "walk-forward"
     ],
     "stars": 711
+  },
+  {
+    "name": "Floo",
+    "repo": "getfloo/floo-cli",
+    "description": "Agent-native cloud for building and running production web apps, with hosting, Postgres, auth, scheduled jobs, storage and sandboxes managed through a remote MCP server; this repo is the open-source CLI.",
+    "category": "platforms",
+    "maintainer": "getfloo",
+    "tags": [
+      "mcp",
+      "deployment",
+      "production-ready"
+    ],
+    "stars": 1
   }
 ]
