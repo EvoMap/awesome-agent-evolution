@@ -110,6 +110,7 @@ Standards and protocols for inter-agent communication and interoperability.
 - [**AlphaSift**](https://github.com/ZhuLinsen/alphasift#readme) - Zero-dependency 14-tool read-only STDIO MCP server, portable SKILL.md, deterministic <= 35 negative-disclosure risk guardrail, and purged walk-forward verification for multi-market quantitative screening. by [@ZhuLinsen](https://github.com/ZhuLinsen) (751 stars)
 - [**A2A x402**](https://github.com/google-agentic-commerce/a2a-x402#readme) - A2A protocol extension adding x402 on-chain payments, letting agents monetize services over Agent-to-Agent calls. by [@google-agentic-commerce](https://github.com/google-agentic-commerce) (575 stars)
 - [**GEP MCP Server**](https://github.com/EvoMap/gep-mcp-server#readme) - MCP Server for Genome Evolution Protocol. Exposes evolution tools to Claude Desktop, Cursor, and any MCP client. by [@EvoMap](https://github.com/EvoMap) (6 stars)
+- [**Holosol SuperRPC**](https://github.com/staccDOTsol/holosol-iaas#readme) - Sovereign 14-chain Solana and EVM JSON-RPC, Streamable HTTP MCP, and A2A v0.3 agent gateway with pay-per-request HTTP 402 (x402) USDC settlement and no signup. by [@staccDOTsol](https://github.com/staccDOTsol) (0 stars)
 <!-- /AUTOGEN:protocols -->
 
 ## Agent Development Platforms
