@@ -1590,6 +1590,19 @@
     "stars": 30
   },
   {
+    "name": "ClickHouse Loom",
+    "repo": "ClickHouse/loom",
+    "description": "Self-hosted memory server shared by a team's coding agents, with lessons linked to the functions and files they name and flagged when that code moves or changes.",
+    "category": "memory",
+    "maintainer": "ClickHouse",
+    "tags": [
+      "mcp",
+      "open-source",
+      "multi-agent"
+    ],
+    "stars": 323
+  },
+  {
     "name": "OrcaReplay",
     "repo": "Continuum-AI-Corp/OrcaReplay",
     "description": "Records a coding agent's exchange with its model provider and replays the run without calling the provider; replay can fork from available checkpoints onto a different model. Recorded tool calls still execute on replay.",
