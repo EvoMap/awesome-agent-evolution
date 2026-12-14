@@ -1770,5 +1770,18 @@
       "optimization"
     ],
     "stars": 549
+  },
+  {
+    "name": "AI-Driven Dev",
+    "repo": "ai-driven-dev/framework",
+    "description": "AI-Driven Development framework that helps engineering teams go from idea to draft pull request. It applies harness engineering to carry project context and standardize delivery across AI coding tools in new and legacy codebases.",
+    "category": "coding",
+    "maintainer": "ai-driven-dev",
+    "tags": [
+      "coding-agents",
+      "harness",
+      "open-source"
+    ],
+    "stars": 608
   }
 ]
