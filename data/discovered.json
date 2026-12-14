@@ -7008,5 +7008,2995 @@
     "topics": [],
     "status": "pending",
     "discoveredAt": "2026-06-14"
+  },
+  {
+    "repo": "obra/superpowers",
+    "description": "An agentic skills framework & software development methodology that works.",
+    "stars": 337037,
+    "suggestedCategory": "platforms",
+    "allMatchedCategories": [
+      "platforms",
+      "coding"
+    ],
+    "topics": [
+      "ai",
+      "brainstorming",
+      "coding",
+      "obra",
+      "sdlc",
+      "skills",
+      "subagent-driven-development",
+      "superpowers"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "DietrichGebert/ponytail",
+    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+    "stars": 211114,
+    "suggestedCategory": "coding",
+    "allMatchedCategories": [
+      "coding"
+    ],
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "cursor-rules",
+      "developer-tools",
+      "llm",
+      "prompt-engineering",
+      "yagni"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "JuliusBrussee/caveman",
+    "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+    "stars": 126471,
+    "suggestedCategory": "coding",
+    "allMatchedCategories": [
+      "coding"
+    ],
+    "topics": [
+      "ai",
+      "anthropic",
+      "caveman",
+      "claude",
+      "claude-code",
+      "llm",
+      "meme",
+      "prompt-engineering",
+      "skill",
+      "tokens"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "pbakaus/impeccable",
+    "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+    "stars": 125928,
+    "suggestedCategory": "coding",
+    "allMatchedCategories": [
+      "coding"
+    ],
+    "topics": [
+      "agent-skills",
+      "ai",
+      "anti-slop",
+      "design",
+      "slop"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "paperclipai/paperclip",
+    "description": "The open-source app everyone uses to manage agents at work",
+    "stars": 121415,
+    "suggestedCategory": "multi-agent",
+    "allMatchedCategories": [
+      "multi-agent"
+    ],
+    "topics": [
+      "acpx",
+      "agent-orchestration",
+      "agent-skills",
+      "agentic-ai",
+      "ai-agents",
+      "ai-engineering",
+      "ai-governance",
+      "ai-tools",
+      "autonomous-agents",
+      "claude"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "career-ops-hq/career-ops",
+    "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an applicat",
+    "stars": 88180,
+    "suggestedCategory": "coding",
+    "allMatchedCategories": [
+      "coding"
+    ],
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "ai-job-search",
+      "ats",
+      "career",
+      "career-ops",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-plugin",
+      "cover-letter"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "OpenMontageInc/OpenMontage",
+    "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video produc",
+    "stars": 87295,
+    "suggestedCategory": "coding",
+    "allMatchedCategories": [
+      "coding"
+    ],
+    "topics": [
+      "agent",
+      "agentic-ai",
+      "ai",
+      "claude",
+      "copilot",
+      "cursor",
+      "elevenlabs",
+      "ffmpeg",
+      "flux",
+      "image-generation"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "headroomlabs-ai/headroom",
+    "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+    "stars": 81996,
+    "suggestedCategory": "coding",
+    "allMatchedCategories": [
+      "coding"
+    ],
+    "topics": [
+      "agent",
+      "ai",
+      "anthropic",
+      "claude-code",
+      "compression",
+      "context-engineering",
+      "context-window",
+      "cursor",
+      "fastapi",
+      "langchain"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "bojieli/ai-agent-book",
+    "description": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码",
+    "stars": 61427,
+    "suggestedCategory": "multi-agent",
+    "allMatchedCategories": [
+      "multi-agent"
+    ],
+    "topics": [
+      "agent",
+      "agent-memory",
+      "ai-agent",
+      "book",
+      "coding-agent",
+      "context-engineering",
+      "large-language-models",
+      "llm",
+      "mcp",
+      "multi-agent"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "herdrdev/herdr",
+    "description": "the runtime your coding agents live on",
+    "stars": 55321,
+    "suggestedCategory": "coding",
+    "allMatchedCategories": [
+      "coding"
+    ],
+    "topics": [
+      "agent",
+      "agent-orchestration",
+      "ai",
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "codex",
+      "coding-agents",
+      "developer-tools",
+      "devtools"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "description": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "stars": 51421,
+    "suggestedCategory": "coding",
+    "allMatchedCategories": [
+      "coding"
+    ],
+    "topics": [
+      "agent-skills",
+      "agentic-skills",
+      "ai-agent-skills",
+      "ai-agents",
+      "ai-coding",
+      "ai-workflows",
+      "antigravity",
+      "antigravity-skills",
+      "claude-code",
+      "claude-code-skills"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "DeusData/codebase-memory-mcp",
+    "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
+    "stars": 49962,
+    "suggestedCategory": "memory",
+    "allMatchedCategories": [
+      "memory",
+      "coding"
+    ],
+    "topics": [
+      "aider",
+      "ast",
+      "claude-code",
+      "code-analysis",
+      "code-intelligence",
+      "codex",
+      "cursor",
+      "cypher",
+      "developer-tools",
+      "gemini-cli"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "LibreChat-AI/LibreChat",
+    "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Mem",
+    "stars": 48155,
+    "suggestedCategory": "memory",
+    "allMatchedCategories": [
+      "memory",
+      "multi-agent",
+      "platforms",
+      "coding"
+    ],
+    "topics": [
+      "agentic-ai",
+      "ai",
+      "ai-agents",
+      "anthropic",
+      "artificial-intelligence",
+      "claude",
+      "deepseek",
+      "gemini",
+      "generative-ai",
+      "librechat"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "codewhale-hq/Codewhale",
+    "description": "Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.",
+    "stars": 41251,
+    "suggestedCategory": "multi-agent",
+    "allMatchedCategories": [
+      "multi-agent"
+    ],
+    "topics": [
+      "agent-client-protocol",
+      "agent-orchestration",
+      "ai-agent",
+      "ai-coding",
+      "cli",
+      "coding-agent",
+      "deepseek",
+      "developer-tools",
+      "llm",
+      "local-llm"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "langfuse/langfuse",
+    "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or u",
+    "stars": 38535,
+    "suggestedCategory": "platforms",
+    "allMatchedCategories": [
+      "platforms"
+    ],
+    "topics": [
+      "ai-gateway",
+      "analytics",
+      "evaluation",
+      "gateway",
+      "langchain",
+      "large-language-models",
+      "llama-index",
+      "llm",
+      "llm-evaluation",
+      "llm-gateway"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "1Panel-dev/1Panel",
+    "description": "🔥 1Panel is a modern, open-source Linux server management panel and a lightweight AI management platform. 1Panel 是专门为 AI 服务器打造的管理面板。",
+    "stars": 37646,
+    "suggestedCategory": "platforms",
+    "allMatchedCategories": [
+      "platforms"
+    ],
+    "topics": [
+      "agent",
+      "deepseek-harness",
+      "docker",
+      "docker-ui",
+      "hermes",
+      "hermes-agent",
+      "linux",
+      "lnmp",
+      "ollama",
+      "openclaw"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "continuedev/continue",
+    "description": "open-source coding agent",
+    "stars": 36666,
+    "suggestedCategory": "coding",
+    "allMatchedCategories": [
+      "coding"
+    ],
+    "topics": [
+      "agent",
+      "ai",
+      "cli",
+      "developer-tools",
+      "open-source"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "AgriciDaniel/claude-seo",
+    "description": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local S",
+    "stars": 35653,
+    "suggestedCategory": "coding",
+    "allMatchedCategories": [
+      "coding"
+    ],
+    "topics": [
+      "ai",
+      "ai-seo",
+      "claude-code",
+      "claude-code-skill",
+      "marketing-automation",
+      "open-source",
+      "seo"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "Infisical/infisical",
+    "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+    "stars": 33953,
+    "suggestedCategory": "platforms",
+    "allMatchedCategories": [
+      "platforms"
+    ],
+    "topics": [
+      "acme",
+      "agents",
+      "ai-agents",
+      "certificate-management",
+      "devsecops",
+      "environment-variables",
+      "kubernetes",
+      "open-source",
+      "pam",
+      "pki"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "jackwener/OpenCLI",
+    "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+    "stars": 33268,
+    "suggestedCategory": "coding",
+    "allMatchedCategories": [
+      "coding"
+    ],
+    "topics": [
+      "agent-browser",
+      "ai-agent",
+      "ai-agents",
+      "ai-tools",
+      "automation",
+      "browser-automation",
+      "browser-use",
+      "chrome-extension",
+      "claude-code",
+      "cli"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "SigNoz/signoz",
+    "description": "SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces in one tool with features like APM, distributed tracing, log mana",
+    "stars": 32840,
+    "suggestedCategory": "platforms",
+    "allMatchedCategories": [
+      "platforms"
+    ],
+    "topics": [
+      "apm",
+      "application-monitoring",
+      "distributed-tracing",
+      "go",
+      "good-first-issue",
+      "jaeger",
+      "log",
+      "logs",
+      "metrics",
+      "monitoring"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "xerj-org/xerj",
+    "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory a",
+    "stars": 27031,
+    "suggestedCategory": "memory",
+    "allMatchedCategories": [
+      "memory"
+    ],
+    "topics": [
+      "agent-memory",
+      "ai-agents",
+      "bm25",
+      "claude-code",
+      "cli",
+      "code-search",
+      "cursor",
+      "database",
+      "elasticsearch",
+      "full-text-search"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "google/elephant-goldfish-model",
+    "description": "Open-source plugin for designing and reviewing software with agents",
+    "stars": 26985,
+    "suggestedCategory": "multi-agent",
+    "allMatchedCategories": [
+      "multi-agent"
+    ],
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "antigravity",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "codex",
+      "codex-plugin",
+      "coding-agents",
+      "context-engineering"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "nocobase/nocobase",
+    "description": "NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides the foundation and governance, and people ma",
+    "stars": 25260,
+    "suggestedCategory": "platforms",
+    "allMatchedCategories": [
+      "platforms"
+    ],
+    "topics": [
+      "admin-dashboard",
+      "agent-harness",
+      "agent-orchestration",
+      "ai-governance",
+      "ai-tools",
+      "coding-agent",
+      "crm",
+      "deepseek-harness",
+      "dsh",
+      "dsh-plugin"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "1jehuang/jcode",
+    "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+    "stars": 22552,
+    "suggestedCategory": "multi-agent",
+    "allMatchedCategories": [
+      "multi-agent"
+    ],
+    "topics": [
+      "ai",
+      "ai-agent",
+      "ai-coding-agent",
+      "claude",
+      "cli",
+      "coding-agent",
+      "llm",
+      "mcp",
+      "openai",
+      "rust"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "kortix-ai/CompanyOS",
+    "description": "Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any ",
+    "stars": 20908,
+    "suggestedCategory": "memory",
+    "allMatchedCategories": [
+      "memory",
+      "multi-agent"
+    ],
+    "topics": [
+      "agent-orchestration",
+      "agent-platform",
+      "agentic-ai",
+      "ai",
+      "ai-agents",
+      "ai-assistant",
+      "ai-workspace",
+      "company-as-code",
+      "company-operating-system",
+      "company-os"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "NVIDIA/auto-ontology",
+    "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM ",
+    "stars": 20026,
+    "suggestedCategory": "platforms",
+    "allMatchedCategories": [
+      "platforms"
+    ],
+    "topics": [],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "windmill-labs/windmill",
+    "description": "Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control wh",
+    "stars": 19083,
+    "suggestedCategory": "platforms",
+    "allMatchedCategories": [
+      "platforms"
+    ],
+    "topics": [
+      "ai-agents",
+      "airflow-alternative",
+      "internal-tools",
+      "open-source",
+      "orchestration",
+      "postgresql",
+      "python",
+      "rust",
+      "self-hostable",
+      "self-hosted"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "xming521/WeClone",
+    "description": "AI that feels more human. Clones that sound more like you. Assistants that know you better. 让 AI 更有活人感，让分身更像你，让助手更懂你",
+    "stars": 18478,
+    "suggestedCategory": "memory",
+    "allMatchedCategories": [
+      "memory"
+    ],
+    "topics": [
+      "agent",
+      "ai-clone",
+      "chat-history",
+      "digital-twin",
+      "llm",
+      "mcp",
+      "memory",
+      "personal-ai",
+      "telegram"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "pipecat-ai/pipecat",
+    "description": "Open Source framework for voice agents, multimodal apps, and realtime AI. Maintained by Daily and the community.",
+    "stars": 17767,
+    "suggestedCategory": "platforms",
+    "allMatchedCategories": [
+      "platforms"
+    ],
+    "topics": [
+      "ai",
+      "chatbot-framework",
+      "chatbots",
+      "real-time",
+      "voice",
+      "voice-assistant"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "xbtlin/ai-berkshire",
+    "description": "AI 时代的伯克希尔：支持 Claude Code / Codex / WorkBuddy 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。 | AI-era Berkshire: a value investing research framework for Claude Code / Codex / WorkBuddy. 4 masters' metho",
+    "stars": 17442,
+    "suggestedCategory": "multi-agent",
+    "allMatchedCategories": [
+      "multi-agent",
+      "platforms"
+    ],
+    "topics": [
+      "ai",
+      "ai-agent",
+      "anthropic",
+      "berkshire-hathaway",
+      "charlie-munger",
+      "china-stock",
+      "claude",
+      "claude-code",
+      "financial-analysis",
+      "fintech"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "akitaonrails/ai-memory",
+    "description": "Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors",
+    "stars": 16999,
+    "suggestedCategory": "memory",
+    "allMatchedCategories": [
+      "memory"
+    ],
+    "topics": [],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "HKUDS/DeepCode",
+    "description": "\"DeepCode: Open Agentic Coding (Agent Harness & Loop Engineering & Multi-Agent Orchestration)\"",
+    "stars": 16924,
+    "suggestedCategory": "multi-agent",
+    "allMatchedCategories": [
+      "multi-agent"
+    ],
+    "topics": [
+      "agentic-coding",
+      "harness-engineering",
+      "llm-agent"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "NanmiCoder/cc-haha",
+    "description": "本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。 | Local-first Claude Code / AI Agent desktop workspace: multi-agent teams, Git wo",
+    "stars": 15822,
+    "suggestedCategory": "multi-agent",
+    "allMatchedCategories": [
+      "multi-agent"
+    ],
+    "topics": [
+      "agent",
+      "ai",
+      "ai-agent",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "coding-agent",
+      "computer-use",
+      "desktop-app",
+      "electron"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "OpenByteInc/QuantDinger",
+    "description": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-asset execution, risk controls, monitoring, ",
+    "stars": 14358,
+    "suggestedCategory": "multi-agent",
+    "allMatchedCategories": [
+      "multi-agent"
+    ],
+    "topics": [
+      "agentic-ai",
+      "ai-agents",
+      "backtesting",
+      "crypto",
+      "finance",
+      "fintech",
+      "investment",
+      "llm",
+      "market-data",
+      "mcp"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "dataelement/bisheng",
+    "description": "BISHENG is an open-source enterprise Agent platform for building, deploying, and managing AI applications. It combines AI agents, workflows, RAG and knowledge management, desktop agent integration, an",
+    "stars": 12590,
+    "suggestedCategory": "platforms",
+    "allMatchedCategories": [
+      "platforms"
+    ],
+    "topics": [
+      "agent",
+      "ai",
+      "chatbot",
+      "dsh",
+      "dsh-plugin",
+      "enterprise",
+      "finetune",
+      "genai",
+      "gpt",
+      "langchian"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "EKKOLearnAI/ekko-studio",
+    "description": "Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web.",
+    "stars": 11979,
+    "suggestedCategory": "multi-agent",
+    "allMatchedCategories": [
+      "multi-agent"
+    ],
+    "topics": [
+      "agent",
+      "ai-agent",
+      "chat-ui",
+      "coding-agents",
+      "dashboard",
+      "ekko-studio",
+      "hermes",
+      "hermes-agent",
+      "hermes-studio",
+      "hermes-web-ui"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "pestphp/pest",
+    "description": "The elegant testing framework for PHP developers and AI agents.",
+    "stars": 11802,
+    "suggestedCategory": "platforms",
+    "allMatchedCategories": [
+      "platforms"
+    ],
+    "topics": [
+      "framework",
+      "pest",
+      "php",
+      "testing"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "omnigent-ai/omnigent",
+    "description": "Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and c",
+    "stars": 11774,
+    "suggestedCategory": "multi-agent",
+    "allMatchedCategories": [
+      "multi-agent",
+      "platforms"
+    ],
+    "topics": [
+      "agent-framework",
+      "agent-governance",
+      "agent-orchestration",
+      "agents",
+      "ai",
+      "ai-agent",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "coding-agents"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "StarTrail-org/PixelRAG",
+    "description": "https://arxiv.org/abs/2606.28344. The end of web parsing. The beginning of scalable pixel-native search. link: https://pixelrag.ai/",
+    "stars": 11467,
+    "suggestedCategory": "memory",
+    "allMatchedCategories": [
+      "memory"
+    ],
+    "topics": [
+      "agent",
+      "ai",
+      "memory",
+      "multimodal",
+      "rag",
+      "search",
+      "searchengine",
+      "vision",
+      "vlm"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "spinabot/brigade",
+    "description": "Brigade — Your personal intelligence, built enterprise-grade",
+    "stars": 11388,
+    "suggestedCategory": "multi-agent",
+    "allMatchedCategories": [
+      "multi-agent"
+    ],
+    "topics": [
+      "agent-runtime",
+      "ai",
+      "ai-crew",
+      "autonomous-agents",
+      "brigade",
+      "brigade-agent",
+      "chatgpt",
+      "clawdbot",
+      "codex",
+      "crustacean"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "FailproofAI/failproofai",
+    "description": "Observability and enforcement for AI agent harnesses. Capture every run and runtime reliability with policy enforcement.  ",
+    "stars": 10551,
+    "suggestedCategory": "safety",
+    "allMatchedCategories": [
+      "safety"
+    ],
+    "topics": [
+      "agent-failure",
+      "agent-harness",
+      "agent-observability",
+      "agent-reliability",
+      "agent-tracing",
+      "ai-agent",
+      "claude-code",
+      "codex",
+      "enforcement",
+      "evals"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "mdiri-ai/SoduWork",
+    "description": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
+    "stars": 10520,
+    "suggestedCategory": "multi-agent",
+    "allMatchedCategories": [
+      "multi-agent"
+    ],
+    "topics": [
+      "agent-harness",
+      "agent-orchestration",
+      "agent-workflows",
+      "ai-agents",
+      "ai-workflows",
+      "anti-slop",
+      "claude-code",
+      "codex",
+      "deepseek",
+      "electron"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "maximhq/bifrost",
+    "description": "Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, v",
+    "stars": 10392,
+    "suggestedCategory": "safety",
+    "allMatchedCategories": [
+      "safety"
+    ],
+    "topics": [
+      "agent-gateway",
+      "ai-gateway",
+      "ai-governance",
+      "api-gateway",
+      "claude-code",
+      "coding-agents",
+      "failover",
+      "gateway",
+      "guardrails",
+      "llm-cost"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "droidrun/mobilerun",
+    "description": "Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and emulators or automate cloud phone fleets at scale. Automate app workflows, test ap",
+    "stars": 10268,
+    "suggestedCategory": "platforms",
+    "allMatchedCategories": [
+      "platforms",
+      "embodied"
+    ],
+    "topics": [
+      "ai-agent",
+      "ai-agents",
+      "android",
+      "android-automation",
+      "benchmarking",
+      "benchmarking-framework",
+      "gui-agent",
+      "ios",
+      "ios-automation",
+      "llm"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "Gentleman-Programming/gentle-ai",
+    "description": "Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills, MCP servers, person",
+    "stars": 9966,
+    "suggestedCategory": "memory",
+    "allMatchedCategories": [
+      "memory"
+    ],
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "ai-coding",
+      "claude-code",
+      "code-review",
+      "codex",
+      "coding-agents",
+      "copilot",
+      "cursor",
+      "developer-tools"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "PurpleDoubleD/locally-uncensored",
+    "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+    "stars": 8297,
+    "suggestedCategory": "coding",
+    "allMatchedCategories": [
+      "coding"
+    ],
+    "topics": [
+      "agent",
+      "ai-chat",
+      "ai-studio",
+      "all-in-one",
+      "coding-agent",
+      "desktop-app",
+      "flux",
+      "image-generation",
+      "linux",
+      "llm"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "GetStream/Agents",
+    "description": "Quickly build text, voice and video agents. Fast, Go based Agent backend with SDKs for every language. Sensible defaults for search, knowledge, skills, telephony, sandboxes, memory and persistence. So",
+    "stars": 8241,
+    "suggestedCategory": "memory",
+    "allMatchedCategories": [
+      "memory"
+    ],
+    "topics": [
+      "agentic-ai",
+      "agents",
+      "ai",
+      "ai-agents",
+      "realtime",
+      "sovereign-ai",
+      "stt",
+      "tts",
+      "video-agents",
+      "video-ai"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "google-research/paper-orchestra",
+    "description": "PaperOrchestra is a multi-agent framework for automated AI research paper writing.",
+    "stars": 7654,
+    "suggestedCategory": "multi-agent",
+    "allMatchedCategories": [
+      "multi-agent"
+    ],
+    "topics": [
+      "ai-research-assistant",
+      "multi-agent-systems"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "katanemo/plano",
+    "description": "Plano is an AI-native proxy server and data plane for agentic apps. Smart LLM routing, observability, agent orchestration, and guardrails so you stay focused on your agents core logic.",
+    "stars": 7148,
+    "suggestedCategory": "safety",
+    "allMatchedCategories": [
+      "safety"
+    ],
+    "topics": [
+      "ai-gateway",
+      "ai-gateway-support",
+      "envoy",
+      "envoyproxy",
+      "gateway",
+      "generative-ai",
+      "llm-gateway",
+      "llm-inference",
+      "llm-proxy",
+      "llm-routing"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "OpenMinis/OpenMinis",
+    "description": "OpenMinis — The AI Agent app across platforms. Fully free and open source.",
+    "stars": 6664,
+    "suggestedCategory": "platforms",
+    "allMatchedCategories": [
+      "platforms"
+    ],
+    "topics": [],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "rlaope/oh-my-hermes",
+    "description": "⚚ The agentic coding framework built for hermes agent",
+    "stars": 6656,
+    "suggestedCategory": "multi-agent",
+    "allMatchedCategories": [
+      "multi-agent"
+    ],
+    "topics": [
+      "agent",
+      "ai",
+      "ai-agent",
+      "ai-tools",
+      "claude-code",
+      "codex",
+      "desktop-app",
+      "hermes-agent",
+      "hermes-skill",
+      "multi-agent"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "EverMind-AI/Raven",
+    "description": "The Harness of Harnesses • Super Agent: a trusted, persistent, self-evolving multi-agent ecosystem for all-domain collaboration.",
+    "stars": 6488,
+    "suggestedCategory": "evolution",
+    "allMatchedCategories": [
+      "evolution"
+    ],
+    "topics": [
+      "ai",
+      "ai-agents",
+      "anthropic",
+      "chatgpt",
+      "claude",
+      "codex",
+      "evermind",
+      "hermes",
+      "hermes-agent",
+      "llm"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "jiwoochris/artex-global",
+    "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only.",
+    "stars": 6375,
+    "suggestedCategory": "multi-agent",
+    "allMatchedCategories": [
+      "multi-agent"
+    ],
+    "topics": [
+      "ai-agent",
+      "autonomous-agents",
+      "blue-team",
+      "cybersecurity",
+      "detection-engineering",
+      "i18n",
+      "korean",
+      "llm",
+      "penetration-testing",
+      "security"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "ageerle/ruoyi-ai",
+    "description": "Enterprise-grade AI agent framework with multi-provider LLM management, secure knowledge bases and high-precision RAG, visual workflow orchestration, and multi-agent coordination.",
+    "stars": 5859,
+    "suggestedCategory": "multi-agent",
+    "allMatchedCategories": [
+      "multi-agent"
+    ],
+    "topics": [
+      "agent",
+      "ai",
+      "knowledge",
+      "mcp",
+      "rag"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "ApodexAI/FrontierAgent",
+    "description": "🧩 FrontierAgent, our agent framework, open-sourced alongside it — native command-line TUI, ReAct and Agent Team modes, one command on macOS and Linux, no preinstall, no hard Docker dependency.",
+    "stars": 5462,
+    "suggestedCategory": "multi-agent",
+    "allMatchedCategories": [
+      "multi-agent"
+    ],
+    "topics": [
+      "agent-orchestration",
+      "agentic-ai",
+      "agentic-framework",
+      "ai-agents",
+      "harness",
+      "multi-agent",
+      "terminal-agent",
+      "tui"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "sandbox-quantum/switch",
+    "description": "Open-source AI teammates in Slack, Teams, Discord, Telegram and Mattermost. Bring Claude Code, Codex, Gemini (Antigravity), Cursor, GitHub Copilot or your own agent on any model, and connect them to G",
+    "stars": 5330,
+    "suggestedCategory": "multi-agent",
+    "allMatchedCategories": [
+      "multi-agent"
+    ],
+    "topics": [
+      "agent-orchestration",
+      "ai-agents",
+      "anthropic",
+      "chatops",
+      "claude-code",
+      "codex",
+      "cursor",
+      "discord",
+      "gemini",
+      "github-copilot"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "langwatch/langwatch",
+    "description": "Open-Source Agent Observability & Evals for AI Platform teams. Trace, test, route and govern every agent & coding assistant in the company.",
+    "stars": 5076,
+    "suggestedCategory": "platforms",
+    "allMatchedCategories": [
+      "platforms"
+    ],
+    "topics": [
+      "agent-testing",
+      "ai",
+      "analytics",
+      "datasets",
+      "dspy",
+      "evaluation",
+      "gpt",
+      "llm",
+      "llm-ops",
+      "llmops"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "SolaceProducts/solace-agent-mesh",
+    "description": "Platform for building and running AI agents across the full lifecycle — build, test, deploy, monitor, improve. Hosts your agents, runs their tools, and coordinates them over an event mesh, with sessio",
+    "stars": 4920,
+    "suggestedCategory": "multi-agent",
+    "allMatchedCategories": [
+      "multi-agent"
+    ],
+    "topics": [
+      "a2a",
+      "a2a-protocol",
+      "agent-mesh",
+      "agentic-ai",
+      "agents",
+      "ai-agents",
+      "event-driven",
+      "framework",
+      "go",
+      "harness"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "Asymptote-Labs/agent-beacon",
+    "description": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
+    "stars": 4462,
+    "suggestedCategory": "evolution",
+    "allMatchedCategories": [
+      "evolution"
+    ],
+    "topics": [
+      "agent-ai-cli",
+      "agent-harnesses",
+      "agent-security",
+      "browser-extension",
+      "ci",
+      "claude-code",
+      "cloud",
+      "codex",
+      "cursor",
+      "detection-engineering"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "lennney/stop-that-shit",
+    "description": "Stop That Shit（别再造史了）｜面向 Codex/GPT 场景的多平台 Hook + Skill Guard：拦截 AI coding agent 无需求的哈希、校验和与任务范围膨胀。 A multi-platform Hook + Skill Guard for AI coding agents in Codex/GPT workflows: stop unrequested has",
+    "stars": 4242,
+    "suggestedCategory": "safety",
+    "allMatchedCategories": [
+      "safety"
+    ],
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "ai-coding",
+      "claude-code",
+      "codex",
+      "codex-cli",
+      "codex-plugin",
+      "developer-tools",
+      "dsh-plugin",
+      "guardrails"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "simonlin1212/TradingAgents-astock",
+    "description": "A股多Agent投研框架 — 适配A股数据源(龙虎榜/游资/解禁等)，7位分析师基于A股规则的辩论决策，基于TradingAgents深度改造，适配大A。A-share multi-agent investment research framework — 7 AI analysts, bull/bear debate, risk assessment。",
+    "stars": 4214,
+    "suggestedCategory": "multi-agent",
+    "allMatchedCategories": [
+      "multi-agent"
+    ],
+    "topics": [
+      "a-share",
+      "ai-agent",
+      "china-stocks",
+      "claude",
+      "fintech",
+      "investment-research",
+      "langgraph",
+      "llm",
+      "multi-agent",
+      "python"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "letta-ai/letta-code",
+    "description": "Memory-first coding agent by Letta that continuously learns and self-improves from experience.",
+    "stars": 4008,
+    "suggestedCategory": "evolution",
+    "allMatchedCategories": [
+      "evolution"
+    ],
+    "topics": [
+      "self-improving",
+      "memory",
+      "coding-agent"
+    ],
+    "status": "added",
+    "discoveredAt": "2026-12-13",
+    "name": "Letta Code"
+  },
+  {
+    "repo": "Ar9av/obsidian-wiki",
+    "description": "Framework for AI agents to build and maintain a digital brain through Obsidian wiki | Memory System for Agents",
+    "stars": 3971,
+    "suggestedCategory": "memory",
+    "allMatchedCategories": [
+      "memory"
+    ],
+    "topics": [
+      "agent-memory",
+      "agent-skills",
+      "brain",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "karpathy",
+      "knowledge-base",
+      "knowledge-graph",
+      "llm-tools"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "Prism-Shadow/penguin-harness",
+    "description": "🐧 Self-Evolving Harness OS for RSI",
+    "stars": 3845,
+    "suggestedCategory": "evolution",
+    "allMatchedCategories": [
+      "evolution"
+    ],
+    "topics": [
+      "agent",
+      "agentic-ai",
+      "ai",
+      "build-tool",
+      "claude-code",
+      "deepseek",
+      "deepseek-harness",
+      "desktop",
+      "harness",
+      "llm"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "tigerless-labs/agent-memory",
+    "description": "Long-term memory runtime for AI agents — plain Markdown as the source of truth, local ranked retrieval, and an independent sleep-time Manage layer. Claude Code and Codex share one store. No API key.",
+    "stars": 3731,
+    "suggestedCategory": "memory",
+    "allMatchedCategories": [
+      "memory"
+    ],
+    "topics": [
+      "agent-memory",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "llm",
+      "local-first",
+      "long-term-memory",
+      "markdown",
+      "mcp",
+      "python"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "samugit83/redamon",
+    "description": "Open-source, self-hosted AI penetration testing framework: maps your attack surface into a graph, autonomously exploits it from a Kali sandbox with human approval gates, and opens PRs that fix what it",
+    "stars": 3720,
+    "suggestedCategory": "protocols",
+    "allMatchedCategories": [
+      "protocols"
+    ],
+    "topics": [
+      "agentic-ai",
+      "ai",
+      "ai-penetration-testing",
+      "ai-pentesting",
+      "autonomous-agents",
+      "bug-bounty",
+      "cybersecurity",
+      "ethical-hacking",
+      "ethical-hacking-tools",
+      "exploitation"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "aoci-spec/aoci-code",
+    "description": "A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code k",
+    "stars": 3320,
+    "suggestedCategory": "memory",
+    "allMatchedCategories": [
+      "memory"
+    ],
+    "topics": [
+      "agent-memory",
+      "agents-md",
+      "ai-coding",
+      "ai-context",
+      "claude-code",
+      "code-indexing",
+      "code-intelligence",
+      "codex",
+      "coding-agent",
+      "context-engineering"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "YTwsy/OpenSurge-for-Mac",
+    "description": "Surge-style whole-home gateway and control plane for macOS with IPv4/IPv6 support— mihomo TUN, dnsmasq-powered DHCP/DNS, per-device routing, and an agent-friendly validation workspace.",
+    "stars": 3058,
+    "suggestedCategory": "embodied",
+    "allMatchedCategories": [
+      "embodied"
+    ],
+    "topics": [
+      "bypass-router",
+      "dhcp",
+      "dns",
+      "dnsmasq",
+      "gateway",
+      "harness-engineering",
+      "home-network",
+      "loop-engineering",
+      "macos",
+      "macos-app"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "felinics/Memoh",
+    "description": "✨ The open-source multi-agent platform. Every agent gets its own computer, desktop, network, and long-term memory.  You can bring your own key, or host your coding agent like Claude Code, Codex and so",
+    "stars": 2843,
+    "suggestedCategory": "platforms",
+    "allMatchedCategories": [
+      "platforms"
+    ],
+    "topics": [
+      "agent",
+      "ai",
+      "ai-companion",
+      "ai-memory",
+      "personal-assistant"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "teaql/teaql-agent-kit",
+    "description": "A model-driven harness for AI coding agents: semantic modeling, app generation, progressive API Assist and evidence-based verification.",
+    "stars": 2826,
+    "suggestedCategory": "coding",
+    "allMatchedCategories": [
+      "coding"
+    ],
+    "topics": [
+      "agentic-coding",
+      "ai-agents",
+      "ai-coding",
+      "ai-native",
+      "code-generation",
+      "coding-agent",
+      "context-management",
+      "ddd",
+      "developer-tools",
+      "domain-driven-design"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "ibm-opensource/AssetOpsBench",
+    "description": "AssetOpsBench - Industry 4.0: A unified benchmark and framework for building, orchestrating, and evaluating domain-specific AI agents for Industry 4.0 asset operations and maintenance, with 460+ scena",
+    "stars": 2585,
+    "suggestedCategory": "multi-agent",
+    "allMatchedCategories": [
+      "multi-agent"
+    ],
+    "topics": [
+      "ai-for-physical-assets",
+      "condition-based-maintenance",
+      "hvac-maintenance",
+      "iot",
+      "llm-agents",
+      "model-context-protocol",
+      "predictive-maintenance",
+      "time-series-forecasting"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "nitrocloudofficial/nitrostack",
+    "description": "The full-stack TypeScript framework to build, test, and deploy production-ready MCP servers and AI-native apps.",
+    "stars": 2569,
+    "suggestedCategory": "protocols",
+    "allMatchedCategories": [
+      "protocols"
+    ],
+    "topics": [
+      "agentic-ai",
+      "ai",
+      "chatgpt",
+      "chatgpt-apps",
+      "claude",
+      "claude-apps",
+      "mcp",
+      "mcp-client",
+      "mcp-server",
+      "mcp-servers"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "tddworks/baguette",
+    "description": "Headless control for iOS simulators, real iPhones and Android emulators — 3D models, taps, swipes, multi-finger gestures, 60 fps streaming, and a multi-device farm",
+    "stars": 2370,
+    "suggestedCategory": "embodied",
+    "allMatchedCategories": [
+      "embodied"
+    ],
+    "topics": [
+      "agent",
+      "android",
+      "android-emulator",
+      "cli",
+      "devicefarm",
+      "ios",
+      "iphone",
+      "simulator",
+      "simulatorkit",
+      "streaming"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "andyhuo520/digital-human-koubo",
+    "description": "AI digital-human talking-head videos from one photo: Renoise MCP generation + 5 editing styles + 48 creator-grade packaging components. Agent skill for Claude Code / Codex / OpenClaw / WorkBuddy …",
+    "stars": 2344,
+    "suggestedCategory": "coding",
+    "allMatchedCategories": [
+      "coding"
+    ],
+    "topics": [],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "kenryu42/cc-safety-net",
+    "description": "Pre-execution safety guard for AI coding agents that intercepts destructive Git and filesystem commands.",
+    "stars": 2228,
+    "suggestedCategory": "safety",
+    "allMatchedCategories": [
+      "safety"
+    ],
+    "topics": [
+      "safety",
+      "guardrails",
+      "coding-agents"
+    ],
+    "status": "added",
+    "discoveredAt": "2026-12-13",
+    "name": "cc-safety-net"
+  },
+  {
+    "repo": "oceanbase/powercontext",
+    "description": "A powerful context manager for AI agents and harnesses, Saving tokens(25% ~ 90%), Multi-agent collaboration, Self-improvement, Security(Traceable, Fine-grained access control, Governed).",
+    "stars": 2133,
+    "suggestedCategory": "evolution",
+    "allMatchedCategories": [
+      "evolution"
+    ],
+    "topics": [
+      "access-control",
+      "agent",
+      "agent-context",
+      "agent-memory",
+      "ai-memory",
+      "claude-code",
+      "claude-code-memory",
+      "codex",
+      "codex-memory",
+      "context"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "zhnt/loushang",
+    "description": "AI-native agent harness for coding workflows by python: multi-model LLM orchestration, stateful sessions, tool governance,   traceable delivery, and provider routing for GPT, Claude, DeepSeek, Qwen, K",
+    "stars": 2109,
+    "suggestedCategory": "multi-agent",
+    "allMatchedCategories": [
+      "multi-agent"
+    ],
+    "topics": [
+      "agent",
+      "agent-harness",
+      "agentic",
+      "ai",
+      "chatgpt",
+      "claude",
+      "claude-code",
+      "codex",
+      "coding",
+      "deepseek"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "awslabs/cli-agent-orchestrator",
+    "description": "Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and more, coordinated in isolated tmux sessions",
+    "stars": 1956,
+    "suggestedCategory": "multi-agent",
+    "allMatchedCategories": [
+      "multi-agent"
+    ],
+    "topics": [
+      "agent-orchestration",
+      "ai-agents",
+      "ai-coding-assistant",
+      "antigravity",
+      "claude-code",
+      "codex",
+      "copilot-cli",
+      "cursor-cli",
+      "developer-tools",
+      "hermes"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "kubewall/kubewall",
+    "description": "kubewall - Kubernetes Dashboard for Multi-Cluster Management Real-Time, Self-Hosted, Single Binary, AI-powered. Manage, monitor & debug K8s clusters in your browser, no cloud, no agents.",
+    "stars": 1954,
+    "suggestedCategory": "multi-agent",
+    "allMatchedCategories": [
+      "multi-agent"
+    ],
+    "topics": [
+      "cloud-native",
+      "dashboard",
+      "developer-tools",
+      "devops",
+      "golang",
+      "k8s",
+      "k8s-dashboard",
+      "kubectl",
+      "kubernetes",
+      "kubernetes-dashboard"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "TokenRhythm/NeoHorse",
+    "description": "NeoHorse-1: Towards Recursive Self-Improvement via Agentic Post-Training with Routing Harness.",
+    "stars": 1718,
+    "suggestedCategory": "evolution",
+    "allMatchedCategories": [
+      "evolution"
+    ],
+    "topics": [
+      "agent",
+      "large-language-models",
+      "llm",
+      "post-training",
+      "recursive-self-improvement",
+      "rsi"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "awdr74100/figwright",
+    "description": "Free, two-way Figma MCP server. Turn designs into framework-aware code, and push code back to the canvas. Works with Claude Code, Cursor, Codex, and any MCP client.",
+    "stars": 1710,
+    "suggestedCategory": "protocols",
+    "allMatchedCategories": [
+      "protocols"
+    ],
+    "topics": [
+      "ai",
+      "claude-code",
+      "codegen",
+      "codex",
+      "cursor",
+      "design-to-code",
+      "figma",
+      "figma-mcp",
+      "figma-plugin",
+      "figma-to-code"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "Ryder-Sun/Meldwork",
+    "description": "Local-first AI agent workspace for multi-agent collaboration, agent orchestration, scoped permissions, evidence-aware runs, and human-in-the-loop decisions.",
+    "stars": 1621,
+    "suggestedCategory": "multi-agent",
+    "allMatchedCategories": [
+      "multi-agent"
+    ],
+    "topics": [
+      "agent-collaboration",
+      "agent-orchestration",
+      "agent-workforce",
+      "ai-agent",
+      "ai-agent-workspace",
+      "human-in-the-loop",
+      "local-ai",
+      "multi-agent-collaboration",
+      "multi-agent-system"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "valkor-ai/loom",
+    "description": "Loop engineering for agentic software delivery.",
+    "stars": 1615,
+    "suggestedCategory": "coding",
+    "allMatchedCategories": [
+      "coding"
+    ],
+    "topics": [],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "akto-api-security/akto",
+    "description": "Akto is the fastest growing AI Security platform for your teams to secure AI agents, MCPs, LLMs, Agent skills, Gen AI apps in your organization.",
+    "stars": 1558,
+    "suggestedCategory": "safety",
+    "allMatchedCategories": [
+      "safety"
+    ],
+    "topics": [
+      "ai-security",
+      "ai-security-governance",
+      "ai-security-prompt-injection-llm-security",
+      "ai-security-testing",
+      "ai-security-tool",
+      "guardrails",
+      "owasp-agentic-top-10",
+      "owasp-llm-top-10",
+      "owasp-mcp-top-10",
+      "red-teaming"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "RISE-X-Lab/OpenCollab",
+    "description": "A research-friendly, high-performance multi-agent collaboration coding framework.",
+    "stars": 1525,
+    "suggestedCategory": "multi-agent",
+    "allMatchedCategories": [
+      "multi-agent"
+    ],
+    "topics": [],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "ruc-datalab/EvoOntology",
+    "description": "Self-evolving ontology layer for data agents to continuously refine domain schemas and reasoning.",
+    "stars": 1413,
+    "suggestedCategory": "evolution",
+    "allMatchedCategories": [
+      "evolution"
+    ],
+    "topics": [
+      "self-evolving",
+      "ontology",
+      "data-agents"
+    ],
+    "status": "added",
+    "discoveredAt": "2026-12-13",
+    "name": "EvoOntology"
+  },
+  {
+    "repo": "miuuyy/Octopus-SI-OS",
+    "description": "A self-evolving agentic OS. A new architecture for agent execution, built on operating-system principles, with the harness as a path toward superintelligence.",
+    "stars": 1399,
+    "suggestedCategory": "evolution",
+    "allMatchedCategories": [
+      "evolution"
+    ],
+    "topics": [
+      "agent-framework",
+      "agentic-os",
+      "ai-agents",
+      "chatgpt",
+      "codex",
+      "computer-use",
+      "llm",
+      "macos",
+      "mcp",
+      "operating-system"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "Parcha-ai/agentrun",
+    "description": "AgentRun is an open-source agent operating system that supercharges your agents. It adds self-improvement, durable execution and a control plane on top of your choice of agent harness, compute and mod",
+    "stars": 1398,
+    "suggestedCategory": "evolution",
+    "allMatchedCategories": [
+      "evolution"
+    ],
+    "topics": [],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "DasterProkio/awesome-ai-companion",
+    "description": "Open-source AI companions, desktop pets, long-term memory & proactive chat. 人机恋开源项目大全。让你的家机能够脱离官端自主存在，拥有记忆和主动性。",
+    "stars": 1371,
+    "suggestedCategory": "memory",
+    "allMatchedCategories": [
+      "memory"
+    ],
+    "topics": [
+      "ai-agents",
+      "ai-companion",
+      "ai-girlfriend",
+      "awesome",
+      "awesome-list",
+      "character-ai",
+      "chatbot",
+      "companion-ai",
+      "conversational-ai",
+      "desktop-pet"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "uvwt/agentdock",
+    "description": "Secure MCP runtime for AI agents to operate local machines, servers, and containers with multi-device orchestration.",
+    "stars": 1315,
+    "suggestedCategory": "multi-agent",
+    "allMatchedCategories": [
+      "multi-agent"
+    ],
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "automation",
+      "devops",
+      "docker",
+      "mcp",
+      "model-context-protocol",
+      "remote-control",
+      "self-hosted",
+      "tool-calling"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "kdlbs/kandev",
+    "description": "AI Kanban & Development Environment. Orchestrate multiple agents, review changes, open PRs. Multi-provider, self-hostable, no telemetry.",
+    "stars": 1286,
+    "suggestedCategory": "multi-agent",
+    "allMatchedCategories": [
+      "multi-agent"
+    ],
+    "topics": [
+      "acp",
+      "agent-orchestration",
+      "agentic-ai",
+      "agentic-development-environment",
+      "ai-agents",
+      "claude-code",
+      "code-review",
+      "coding-agents",
+      "developer-tools",
+      "github-copilot"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "pnoker/iot-dc3",
+    "description": "IoT DC3 — Connect the Physical World to AI. An open-source Industrial IoT Runtime for Physical AI: 36 protocol drivers, edge-to-cloud data delivery, and an MCP tool gateway so AI agents act on devices",
+    "stars": 1268,
+    "suggestedCategory": "embodied",
+    "allMatchedCategories": [
+      "embodied"
+    ],
+    "topics": [
+      "ai",
+      "ai-agents",
+      "cloud-native",
+      "data-collection",
+      "device-management",
+      "edge-computing",
+      "iiot",
+      "industrial-iot",
+      "iot",
+      "java"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "larlarua/AutoCVE",
+    "description": "Agent-driven automated CVE discovery platform for source code auditing, vulnerability verification, and report generation.",
+    "stars": 1256,
+    "suggestedCategory": "coding",
+    "allMatchedCategories": [
+      "coding"
+    ],
+    "topics": [
+      "agent",
+      "ai-security",
+      "code-audit",
+      "cve",
+      "fastapi",
+      "llm-agent",
+      "multi-agent",
+      "penetration-testing",
+      "react",
+      "security-audit"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "lobehub/awesome-rsi",
+    "description": "A curated research map of Recursive Self-Improvement (RSI): models, agents, harnesses, embodied systems, automated AI R&D, benchmarks, and safety.",
+    "stars": 1247,
+    "suggestedCategory": "evolution",
+    "allMatchedCategories": [
+      "evolution",
+      "embodied"
+    ],
+    "topics": [
+      "agi",
+      "ai",
+      "ai-agents",
+      "ai-model",
+      "ai-safety",
+      "artificial-intelligence",
+      "automated-ai",
+      "awesome",
+      "awesome-list",
+      "awesome-lists"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "ant-research/AntOmniEvo",
+    "description": "Auto-evolution framework by Ant Research for continuous automated algorithm discovery and optimization.",
+    "stars": 1243,
+    "suggestedCategory": "evolution",
+    "allMatchedCategories": [
+      "evolution"
+    ],
+    "topics": [
+      "self-evolving",
+      "optimization",
+      "algorithms"
+    ],
+    "status": "added",
+    "discoveredAt": "2026-12-13",
+    "name": "AntOmniEvo"
+  },
+  {
+    "repo": "microsoft/power-platform-skills",
+    "description": "A plugin marketplace for GitHub Copilot and other AI agents that provides Power Platform development plugins, including reusable skills, agents, and commands for building and deploying solutions.",
+    "stars": 1227,
+    "suggestedCategory": "platforms",
+    "allMatchedCategories": [
+      "platforms"
+    ],
+    "topics": [
+      "claude-code-plugin",
+      "claude-code-skills",
+      "code-apps",
+      "github-copilot-plugin",
+      "power-apps",
+      "power-pages",
+      "power-platform"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "mateaix/mateclaw",
+    "description": "🤖 MateClaw — Your second brain with Multi-Agent Orchestration, MCP Protocol, Skills & Memory, Dream, and Multi-Channel Support. Built on Spring AI Alibaba.",
+    "stars": 1226,
+    "suggestedCategory": "multi-agent",
+    "allMatchedCategories": [
+      "multi-agent"
+    ],
+    "topics": [
+      "agent",
+      "agent-harness",
+      "agentscope-java",
+      "ai-agent",
+      "dingtalk-robot",
+      "feishu-bot",
+      "llm-wiki",
+      "loop-engineering",
+      "mcp-protocol",
+      "multi-agent"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "opencrabs/opencrabs",
+    "description": "The all-in-one AI agent. Build mobile apps, frontend, backend, manages files, deep research, schedule tasks and events. Self-improving, self-healing, fully autonomous. TUI, CLI and Daemon. Connect to ",
+    "stars": 1044,
+    "suggestedCategory": "evolution",
+    "allMatchedCategories": [
+      "evolution"
+    ],
+    "topics": [
+      "agent-orchestration",
+      "agentic-ai",
+      "agentic-framework",
+      "autonomous-agents",
+      "harness",
+      "harness-framework",
+      "open-source",
+      "opencrabs",
+      "orchestration-framework",
+      "recursive-self-improvement"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "beita6969/ScienceClaw",
+    "description": "Verifiable program-level self-evolution for AI-for-Science agents: Skills and typed Operators grow from replay-verified executions.",
+    "stars": 1039,
+    "suggestedCategory": "evolution",
+    "allMatchedCategories": [
+      "evolution"
+    ],
+    "topics": [
+      "ai",
+      "ai-agent",
+      "bioinformatics",
+      "literature-review",
+      "llm",
+      "mcp",
+      "meta-analysis",
+      "openclaw",
+      "pubmed",
+      "research"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "Cygnux-Labs/Tracekit",
+    "description": "Tracekit records what your AI agents do, decides each tool call before it runs, and gives you a signed record anyone can verify offline: tamper-evident tracing, policy gates and cross-checks for AI ag",
+    "stars": 1014,
+    "suggestedCategory": "safety",
+    "allMatchedCategories": [
+      "safety"
+    ],
+    "topics": [
+      "agent-observability",
+      "agent-security",
+      "ai-agents",
+      "ai-safety",
+      "audit-log",
+      "audit-trail",
+      "certificate-transparency",
+      "claude-code",
+      "claude-code-hooks",
+      "guardrails"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "lidge-ai/ima2-gen",
+    "description": "Local-first visual generation runtime and studio for people and coding agents, with reproducible image and video workflows across multiple providers.",
+    "stars": 948,
+    "suggestedCategory": "coding",
+    "allMatchedCategories": [
+      "coding"
+    ],
+    "topics": [
+      "ai-agent",
+      "gemini",
+      "grok",
+      "image-generation",
+      "local-first",
+      "mcp",
+      "node-editor",
+      "openai",
+      "video-generation",
+      "visual-workflow"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "Kulaxyz/self-learning-skills",
+    "description": "A self-improving skill for AI coding agents (Claude Code, Cursor, AGENTS.md): recognize a hard-won golden path in a session and harvest it into a reusable skill/rule for next time.",
+    "stars": 924,
+    "suggestedCategory": "evolution",
+    "allMatchedCategories": [
+      "evolution"
+    ],
+    "topics": [],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "hoophq/hoop",
+    "description": "Open-source enforcement at runtime that masks sensitive data and blocks destructive commands from AI agents. You change one thing: your agent's port.",
+    "stars": 884,
+    "suggestedCategory": "safety",
+    "allMatchedCategories": [
+      "safety"
+    ],
+    "topics": [
+      "agent",
+      "data-masking",
+      "databases",
+      "grpc",
+      "guardrails",
+      "llm",
+      "proxy",
+      "security",
+      "sidecar"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "Ark0N/Codeman",
+    "description": "Self-hosted mission control for AI coding agents: run Claude Code, Codex, OpenCode, Gemini, Copilot and 6 more in tmux, 24/7, from any device, with a native Mac app",
+    "stars": 866,
+    "suggestedCategory": "embodied",
+    "allMatchedCategories": [
+      "embodied"
+    ],
+    "topics": [
+      "agent",
+      "ai-agents",
+      "claude",
+      "claude-ai",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "codex",
+      "deepseek",
+      "developer-tools"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "Haozhe-Xing/agent_learning",
+    "description": "A systematic AI Agent development tutorial covering LLM agents, RAG, tool use, memory systems, multi-agent systems, LangChain, LangGraph, MCP, and agentic RL.｜从零开始学 AI Agent 开发 | 系统、全面、实战导向的 Agent 开发教",
+    "stars": 853,
+    "suggestedCategory": "memory",
+    "allMatchedCategories": [
+      "memory"
+    ],
+    "topics": [
+      "agent-learning",
+      "agentic-workflow",
+      "ai-agent",
+      "ai-agent-tutorial",
+      "dspy",
+      "grpo",
+      "langchain",
+      "large-language-models",
+      "llm",
+      "mcp"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "himovo/movo",
+    "description": "Turn DeepSeek Harness into a self-hosted enterprise Agent platform with knowledge, deep research, content generation, vibe coding, browser automation, governance, and admin controls.",
+    "stars": 847,
+    "suggestedCategory": "coding",
+    "allMatchedCategories": [
+      "coding"
+    ],
+    "topics": [
+      "agent",
+      "ai-agents",
+      "brower-automation",
+      "dsh-plugin",
+      "enterprise-agents",
+      "mcp",
+      "movo",
+      "rag",
+      "skills",
+      "vibe-coding"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "verygoodplugins/automem",
+    "description": "Long-term memory for AI assistants. Graph + vector store that recalls decisions, relationships, and context across sessions.",
+    "stars": 836,
+    "suggestedCategory": "memory",
+    "allMatchedCategories": [
+      "memory"
+    ],
+    "topics": [
+      "ai",
+      "ai-memory",
+      "anthropic",
+      "automem",
+      "falkordb",
+      "graph-database",
+      "llm",
+      "memory",
+      "qdrant",
+      "rag"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "pskoett/self-improving-agent",
+    "description": "Self-improvement skill for OpenClaw. It captures learnings, errors, and feature requests to support continuous improvement across sessions. It is a agent knowledge skill made for the skill marketplace",
+    "stars": 803,
+    "suggestedCategory": "evolution",
+    "allMatchedCategories": [
+      "evolution"
+    ],
+    "topics": [
+      "agent",
+      "agent-skills",
+      "knowledge-management",
+      "memory",
+      "openclaw",
+      "openclaw-skill",
+      "openclaw-skills"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "calmrocks/ai-engineer-notebooks",
+    "description": "Hands-on, framework-free Colab notebooks for the AI Engineer / Forward Deployed Engineer (FDE) skill set — model APIs, structured output, tool calling, RAG, evals-as-the-spine, agents (loop from scrat",
+    "stars": 786,
+    "suggestedCategory": "safety",
+    "allMatchedCategories": [
+      "safety"
+    ],
+    "topics": [
+      "agents",
+      "ai-engineer",
+      "ai-engineering",
+      "colab",
+      "evals",
+      "fine-tuning",
+      "forward-deployed-engineer",
+      "generative-ai",
+      "groq",
+      "jupyter-notebook"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "newo-ether/Agora",
+    "description": "Android BYOK LLM client with multi-provider access, agentic workflows, and remote device control.",
+    "stars": 780,
+    "suggestedCategory": "embodied",
+    "allMatchedCategories": [
+      "embodied"
+    ],
+    "topics": [],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "mindsdb/anton",
+    "description": "self-improving agent",
+    "stars": 754,
+    "suggestedCategory": "evolution",
+    "allMatchedCategories": [
+      "evolution"
+    ],
+    "topics": [
+      "agi",
+      "ai",
+      "ai-agents",
+      "claude-cow",
+      "clawdbot",
+      "code-generation",
+      "coworker",
+      "hermes-agent",
+      "jupyter-notebook",
+      "moltbot"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "y5ez3g/facadecode",
+    "description": "A high-performance agent collaboration framework with a modern agent panel for IDEs.",
+    "stars": 727,
+    "suggestedCategory": "multi-agent",
+    "allMatchedCategories": [
+      "multi-agent"
+    ],
+    "topics": [
+      "ade",
+      "agent-collaboration",
+      "agent-ide",
+      "agent-team",
+      "agent-teams",
+      "agentic-engineering",
+      "ai-coding-agent",
+      "ai-developer-tools",
+      "ai-orchestration",
+      "claude-agents"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "meodai/skill.color-expert",
+    "description": "Agent skill for color science expertise. Many references covering color spaces, accessibility (APCA, WCAG), palette   generation, pigment mixing, and historical color theory. Works with Claude Code, C",
+    "stars": 701,
+    "suggestedCategory": "coding",
+    "allMatchedCategories": [
+      "coding"
+    ],
+    "topics": [
+      "chatgpt",
+      "claude",
+      "claude-code",
+      "codex",
+      "copilot",
+      "cursor",
+      "skill"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "selfimproving-agent/Awesome-Self-Improving-Agents",
+    "description": "A curated list for Self-Improvement in Foundation Model Based Agentic Systems.",
+    "stars": 680,
+    "suggestedCategory": "evolution",
+    "allMatchedCategories": [
+      "evolution"
+    ],
+    "topics": [
+      "agent",
+      "agent-survey",
+      "agentic-ai",
+      "awesome-list",
+      "llm",
+      "recursive-self-improvement",
+      "self-evolving",
+      "self-improving-agents"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "seanbabalala/SiftGate",
+    "description": "Self-hosted AI gateway for enterprise AI governance: scoped keys and policy, metadata-only audit, budgets and chargeback, smart routing and failover for apps, coding agents and MCP tools.",
+    "stars": 680,
+    "suggestedCategory": "safety",
+    "allMatchedCategories": [
+      "safety"
+    ],
+    "topics": [
+      "ai-gateway",
+      "ai-governance",
+      "anthropic",
+      "audit-log",
+      "budget",
+      "claude-code",
+      "coding-agents",
+      "cost-management",
+      "enterprise",
+      "guardrails"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "nepfaff/scenesmith",
+    "description": "Code for \"SceneSmith: Agentic Generation of Simulation-Ready Indoor Scenes\", ICML 2026 Spotlight",
+    "stars": 666,
+    "suggestedCategory": "coding",
+    "allMatchedCategories": [
+      "coding"
+    ],
+    "topics": [],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "paladini/harness-score",
+    "description": "Your AI coding agent is only as reliable as the harness around it. Measure that harness in seconds with harness-score.",
+    "stars": 651,
+    "suggestedCategory": "safety",
+    "allMatchedCategories": [
+      "safety"
+    ],
+    "topics": [
+      "ai-agents",
+      "ai-assisted-development",
+      "cli",
+      "cursor",
+      "cursor-plugin",
+      "developer-tools",
+      "guardrails",
+      "harness-engineering",
+      "maturity-model",
+      "static-analysis"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "Tongyi-MAI/OpenGCUA",
+    "description": "Open-source generalist computer-use agent stack combining GUI interaction and code execution.",
+    "stars": 649,
+    "suggestedCategory": "embodied",
+    "allMatchedCategories": [
+      "embodied"
+    ],
+    "topics": [
+      "computer-use",
+      "gui-agent",
+      "embodied-ai"
+    ],
+    "status": "added",
+    "discoveredAt": "2026-12-13",
+    "name": "OpenGCUA"
+  },
+  {
+    "repo": "AetherLabsAI/RSIAgent",
+    "description": "A training-free multi-agent framework for recursive self-improvement in new environments through broad-then-deep autonomous exploration and reusable memory.",
+    "stars": 636,
+    "suggestedCategory": "evolution",
+    "allMatchedCategories": [
+      "evolution"
+    ],
+    "topics": [],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "matrixorigin/memoria",
+    "description": "Secure memory management for AI Agents • Ensures data integrity • Reduces hallucinations • Maintains consistent long-term context",
+    "stars": 632,
+    "suggestedCategory": "memory",
+    "allMatchedCategories": [
+      "memory"
+    ],
+    "topics": [
+      "agent",
+      "ai",
+      "database",
+      "llm",
+      "memory",
+      "storage"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "neo4j-labs/agent-memory",
+    "description": "A graph-native memory system for AI agents and context graphs. Store conversations, build knowledge graphs, and let your agents learn from their own reasoning — all backed by Neo4j.",
+    "stars": 628,
+    "suggestedCategory": "memory",
+    "allMatchedCategories": [
+      "memory"
+    ],
+    "topics": [
+      "agent-memory",
+      "context-graph",
+      "context-graphs",
+      "graph-based-reasoning",
+      "knowledge-graph",
+      "neo4j"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "chainloop-dev/chainloop",
+    "description": "Agentic SDLC infrastructure. Define guardrails. Collect signals. Enforce continuously. Signed records of what your AI coding agents and CI/CD pipelines did, checked against policies as code, with the ",
+    "stars": 623,
+    "suggestedCategory": "safety",
+    "allMatchedCategories": [
+      "safety"
+    ],
+    "topics": [
+      "agentic-sdlc",
+      "ai-agents",
+      "ai-governance",
+      "ai-sessions",
+      "attestation",
+      "autonomous-agents",
+      "coding-agents",
+      "compliance",
+      "cyclonedx",
+      "devsecops"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "jaylfc/taOS",
+    "description": "Self-hosted AI agent OS. Your memory, chat, agents, and files stay on hardware you own, offline by default, cloud by choice. Offline AI memory (taOSmd), self-hosted multi-framework group chat, a full ",
+    "stars": 621,
+    "suggestedCategory": "memory",
+    "allMatchedCategories": [
+      "memory"
+    ],
+    "topics": [
+      "agent-framework",
+      "ai-agents",
+      "ai-platform",
+      "apple-silicon",
+      "data-sovereignty",
+      "distributed-computing",
+      "kv-cache-quantization",
+      "llm",
+      "llm-inference",
+      "local-first"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "liaotxcn/Weave",
+    "description": "A highly efficient, secure, and stable application development platform with excellent performance, easy scalability, and deep integration of AI capabilities such as LLM, AI Chat, RAG, and Agents.",
+    "stars": 606,
+    "suggestedCategory": "platforms",
+    "allMatchedCategories": [
+      "platforms"
+    ],
+    "topics": [
+      "agent",
+      "aichat",
+      "docker",
+      "eino",
+      "gin",
+      "golang",
+      "k8s",
+      "llm",
+      "mcp",
+      "plugin-system"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "christopherkarani/Swarm",
+    "description": "Type-safe tools, on-device inference, multi-agent workflows, memory, and guardrails, in one Swift-native runtime",
+    "stars": 590,
+    "suggestedCategory": "safety",
+    "allMatchedCategories": [
+      "safety"
+    ],
+    "topics": [
+      "agent",
+      "agentic-ai",
+      "agentic-systems",
+      "agents",
+      "ai",
+      "ai-agents",
+      "foundation-models",
+      "ios",
+      "langchain",
+      "machine-learning"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "scaleapi/SWE-bench_Pro-os",
+    "description": "SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?",
+    "stars": 582,
+    "suggestedCategory": "coding",
+    "allMatchedCategories": [
+      "coding"
+    ],
+    "topics": [],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "PetoiCamp/OpenCatEsp32-Quadruped-Robot",
+    "description": "An ESP32-based open source quadruped robot pet framework for developing Boston Dynamics-style four-legged robots that are perfect for STEM, coding & robotics education, IoT robotics applications, AI-e",
+    "stars": 579,
+    "suggestedCategory": "embodied",
+    "allMatchedCategories": [
+      "embodied"
+    ],
+    "topics": [
+      "ai",
+      "arduino",
+      "block-coding",
+      "education",
+      "esp32",
+      "iot",
+      "legged-robot",
+      "physical-ai",
+      "quadruped",
+      "quadruped-robot-gaits"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "Vigil-SOC/vigil",
+    "description": "Open-source agentic AI SOC with a human on the loop. Agents triage, investigate and hunt over MCP; an autonomous SOC daemon works new findings, and outside action waits for a person. Each run writes a",
+    "stars": 570,
+    "suggestedCategory": "evolution",
+    "allMatchedCategories": [
+      "evolution"
+    ],
+    "topics": [
+      "agentic-security",
+      "agentic-soc",
+      "ai-soc",
+      "autonomous-soc",
+      "blue-team",
+      "cybersecurity-tools",
+      "detection-engineering",
+      "incident-response",
+      "mcp",
+      "purple-team"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "level09/enferno",
+    "description": "Lean Flask framework built for coding agents: Vue 3 + Vuetify with no build step, production-ready auth (2FA, passkeys, OAuth), AGENTS.md, an agent skill and a read-only MCP server. No webpack, no nod",
+    "stars": 570,
+    "suggestedCategory": "protocols",
+    "allMatchedCategories": [
+      "protocols"
+    ],
+    "topics": [
+      "agents-md",
+      "ai-agents",
+      "celery",
+      "claude-code",
+      "docker",
+      "flask",
+      "mcp",
+      "postgresql",
+      "python",
+      "redis"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "ZaxbyHub/opencode-swarm",
+    "description": "  Architect-centric agentic swarm plugin for OpenCode. Hub-and-spoke orchestration with SME consultation, code generation, and QA review.",
+    "stars": 559,
+    "suggestedCategory": "coding",
+    "allMatchedCategories": [
+      "coding"
+    ],
+    "topics": [
+      "agent-swarm",
+      "ai-agents",
+      "ai-coding",
+      "automation",
+      "bun",
+      "cli",
+      "code-review",
+      "coding-agent",
+      "developer-tools",
+      "github"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "imbue-ai/darwinian_evolver",
+    "description": "Open-source framework by Imbue for evolving code and prompts via Darwinian selection.",
+    "stars": 549,
+    "suggestedCategory": "prompt-optimization",
+    "allMatchedCategories": [
+      "prompt-optimization"
+    ],
+    "topics": [
+      "prompt-evolution",
+      "code-evolution",
+      "optimization"
+    ],
+    "status": "added",
+    "discoveredAt": "2026-12-13",
+    "name": "Darwinian Evolver"
+  },
+  {
+    "repo": "LeoYeAI/talewell",
+    "description": "Plugin-first long-term memory for agent platforms — reference implementation of AMP (Agent Memory Protocol).",
+    "stars": 548,
+    "suggestedCategory": "memory",
+    "allMatchedCategories": [
+      "memory"
+    ],
+    "topics": [
+      "ai-agent",
+      "auto-dream",
+      "llm",
+      "memory",
+      "memory-management",
+      "myclaw",
+      "openclaw"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "agencyenterprise/PromptInject",
+    "description": "PromptInject is a framework that assembles prompts in a modular fashion to provide a quantitative analysis of the robustness of LLMs to adversarial prompt attacks. 🏆 Best Paper Awards @ NeurIPS ML Sa",
+    "stars": 540,
+    "suggestedCategory": "safety",
+    "allMatchedCategories": [
+      "safety"
+    ],
+    "topics": [
+      "adversarial-attacks",
+      "agi",
+      "agi-alignment",
+      "ai-alignment",
+      "ai-safety",
+      "chain-of-thought",
+      "gpt-3",
+      "language-models",
+      "large-language-models",
+      "machine-learning"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "aerovato/operator-memory",
+    "description": "The self-improving context engine for coding agents.",
+    "stars": 536,
+    "suggestedCategory": "evolution",
+    "allMatchedCategories": [
+      "evolution"
+    ],
+    "topics": [
+      "agent",
+      "agent-memory",
+      "ai",
+      "chatgpt",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "codex",
+      "codex-skill"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "PapilotAI/papilot",
+    "description": "Next-Generation AI LaTeX Editor: annotate the PDF, review typeset diffs, and live-sync with Overleaf. Works with Claude Code, Codex, Cursor, Copilot and more.",
+    "stars": 532,
+    "suggestedCategory": "coding",
+    "allMatchedCategories": [
+      "coding"
+    ],
+    "topics": [
+      "academic",
+      "academic-writing",
+      "agent",
+      "agents",
+      "ai-agent",
+      "claude-code",
+      "codex",
+      "cursor",
+      "diff",
+      "electron"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "a2aproject/a2a-go",
+    "description": "Golang SDK for A2A Protocol",
+    "stars": 527,
+    "suggestedCategory": "protocols",
+    "allMatchedCategories": [
+      "protocols"
+    ],
+    "topics": [
+      "a2a",
+      "a2a-client",
+      "a2a-protocol",
+      "a2a-server",
+      "agent-server",
+      "agent-to-agent",
+      "agents",
+      "ai",
+      "go",
+      "multiagent-systems"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "capture0x/AdStrike",
+    "description": "AI-powered modular Active Directory red-team framework for authorized penetration testing, AD enumeration, attack-path analysis,   Kerberos/ADCS workflows, reporting, operator automation, and MCP serv",
+    "stars": 520,
+    "suggestedCategory": "protocols",
+    "allMatchedCategories": [
+      "protocols"
+    ],
+    "topics": [
+      "active-directory",
+      "active-directory-exploitation",
+      "active-directory-security",
+      "ad-agent",
+      "ad-attack",
+      "ad-attack-paths",
+      "adtool",
+      "adtoolkit",
+      "agent",
+      "ai"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "openJiuwen-ai/iCode",
+    "description": "A lightweight, extensible, fully offline development platform and agent/workflow toolkit for the AI era, with an intuitive TUI, easy deployment, and complete control over your data, agents, and workfl",
+    "stars": 520,
+    "suggestedCategory": "platforms",
+    "allMatchedCategories": [
+      "platforms"
+    ],
+    "topics": [],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "statewright/statewright",
+    "description": "State machine guardrails for AI agents",
+    "stars": 512,
+    "suggestedCategory": "safety",
+    "allMatchedCategories": [
+      "safety"
+    ],
+    "topics": [],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "raulvidis/hermes-android",
+    "description": "Android device control for hermes-agent — bridge app + Python toolset",
+    "stars": 511,
+    "suggestedCategory": "embodied",
+    "allMatchedCategories": [
+      "embodied"
+    ],
+    "topics": [],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "Sagargupta16/awesome-mcp-servers",
+    "description": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
+    "stars": 500,
+    "suggestedCategory": "protocols",
+    "allMatchedCategories": [
+      "protocols"
+    ],
+    "topics": [
+      "ai",
+      "ai-tools",
+      "awesome",
+      "awesome-list",
+      "claude",
+      "llm",
+      "mcp",
+      "mcp-servers",
+      "model-context-protocol"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
   }
 ]
