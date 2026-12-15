@@ -1746,6 +1746,19 @@
     "stars": 1243
   },
   {
+    "name": "Habitat",
+    "repo": "EigenformAI/habitat",
+    "description": "Local environment where open-weight agents steer their own activations and choose which of their experiences to train into LoRA adapters for later sessions.",
+    "category": "evolution",
+    "maintainer": "EigenformAI",
+    "tags": [
+      "self-improving",
+      "activation-steering",
+      "lora"
+    ],
+    "stars": 11
+  },
+  {
     "name": "OpenGCUA",
     "repo": "Tongyi-MAI/OpenGCUA",
     "description": "Open-source generalist computer-use agent stack combining GUI interaction and code execution.",
