@@ -304,6 +304,7 @@ Projects connecting AI agents to physical devices, robotics, and real-world envi
 - [AGENTSAFE: Unified Framework for Ethical Assurance and Governance](https://arxiv.org/abs/2512.03180) (arXiv'25) - Design, runtime, and audit controls covering the agentic loop.
 - [OpenGuardrails: Context-Aware AI Guardrails Platform](https://arxiv.org/abs/2510.19169) (arXiv'25) - Per-request configurable detection for content-safety violations, model-manipulation attacks, and sensitive-data leakage.
 - [Jailbreaking LLMs' Safeguard with Universal Magic Words for Text Embedding Models](https://arxiv.org/abs/2501.18280) (arXiv'25) - Universal suffix that manipulates text-embedding similarity to bypass safety guardrails across ChatGPT, DeepSeek, and Qwen.
+- [Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents](https://arxiv.org/abs/2612.07857) (arXiv'26) - Shows that lessons a self-evolving agent learns in one authorization context raise policy-denied disclosures in others, 1.7-3.2x after six generations on six open models. Binding each learned artifact to its source policy key confines the effect at a 2-8 point cost in raw task completion.
 
 ### Embodied AI and Robotics
 
