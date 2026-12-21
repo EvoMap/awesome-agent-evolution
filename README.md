@@ -271,6 +271,7 @@ Projects connecting AI agents to physical devices, robotics, and real-world envi
 - [Agent Workflow Memory](https://arxiv.org/abs/2409.07429) (ICML'25) - Memory tied to agent workflow patterns.
 - [MemoryBank: Enhancing Large Language Models with Long-Term Memory](https://arxiv.org/abs/2305.10250) (AAAI'24) - Structured long-term memory for LLMs.
 - [Compress to Impress](https://aclanthology.org/2025.coling-main.51/) (COLING'25) - Compression-based memory for extended dialogues.
+- [EviLoom: Query-Time Evidence Weaving from Multimodal Memory](https://arxiv.org/abs/2612.26268) (arXiv'26) - Decides which memory records to combine and which visual details to read only after the question is known. Up to 3.8 points higher overall score on ATM-Bench, with at least 5.6x lower online cost than the strongest baselines.
 
 ### Prompt and Behaviour Evolution
 
