@@ -1783,5 +1783,18 @@
       "open-source"
     ],
     "stars": 609
+  },
+  {
+    "name": "Lobu",
+    "repo": "lobu-ai/lobu",
+    "description": "Open-source context layer and ontology for AI agents that defines entities, relationships, segments, and metrics once so every agent reads them the same way, with shared permission-aware memory, live tools, and durable Automations.",
+    "category": "memory",
+    "maintainer": "lobu-ai",
+    "tags": [
+      "agent-memory",
+      "ontology",
+      "mcp"
+    ],
+    "stars": 244
   }
 ]
