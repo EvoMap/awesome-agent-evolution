@@ -218,6 +218,7 @@ Projects focused on controlling agent actions, enforcing policies, and preventin
 - [**AgentDoG**](https://github.com/AI45Lab/AgentDoG#readme) - Diagnostic guardrail framework for AI agent safety and security. Detects and intercepts unsafe agent behavior at runtime. by [@AI45Lab](https://github.com/AI45Lab) (1,055 stars)
 - [**SEMAPRAX**](https://github.com/wavect/semaprax#readme) - Beta systems language and toolchain for coding-agent workflows, with semantic graph and context inspection and review- and replay-checked semantic patch transactions. by [@wavect](https://github.com/wavect) (25 stars)
 - [**Memory Poisoning Lab**](https://github.com/RishabhPande/memory-poison-lab#readme) - Local teaching range for agent-memory poisoning with six synthetic scenarios, scripted deterministic agents, origin-aware defenses, and conflict-scoped repair. by [@RishabhPande](https://github.com/RishabhPande) (1 star)
+- [**EvoPrivacy**](https://github.com/yagobski/EvoPrivacy#readme) - Code and stored logs for measuring and confining cross-context disclosure drift in self-evolving LLM agents by binding each learned procedure or memory note to the role, purpose and consent state of its source episode. by [@yagobski](https://github.com/yagobski) (1 star)
 <!-- /AUTOGEN:safety -->
 
 ## Embodied AI

@@ -1809,5 +1809,18 @@
       "mcp"
     ],
     "stars": 244
+  },
+  {
+    "name": "EvoPrivacy",
+    "repo": "yagobski/EvoPrivacy",
+    "description": "Code and stored logs for measuring and confining cross-context disclosure drift in self-evolving LLM agents by binding each learned procedure or memory note to the role, purpose and consent state of its source episode.",
+    "category": "safety",
+    "maintainer": "yagobski",
+    "tags": [
+      "agent-safety",
+      "privacy",
+      "self-evolving-agents"
+    ],
+    "stars": 1
   }
 ]
