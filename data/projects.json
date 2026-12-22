@@ -1822,5 +1822,18 @@
       "self-evolving-agents"
     ],
     "stars": 1
+  },
+  {
+    "name": "Mirabase",
+    "repo": "mirabase/mirabase",
+    "description": "Open-source context system where memories from versioned files and conversations cite their source version and sentence and update when a file changes; each task gets one cited context pack.",
+    "category": "memory",
+    "maintainer": "mirabase",
+    "tags": [
+      "mcp",
+      "multi-agent",
+      "open-source"
+    ],
+    "stars": 1220
   }
 ]
