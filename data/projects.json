@@ -1191,7 +1191,7 @@
   {
     "name": "ChatLab",
     "repo": "ChatLab/ChatLab",
-    "description": "Rediscover your social memories with local, AI-powered analysis. 本地化的聊天记录分析工具，通过 AI Agent 回顾你的社交记忆。",
+    "description": "Rediscover your social memories with local, AI-powered analysis. \u672c\u5730\u5316\u7684\u804a\u5929\u8bb0\u5f55\u5206\u6790\u5de5\u5177\uff0c\u901a\u8fc7 AI Agent \u56de\u987e\u4f60\u7684\u793e\u4ea4\u8bb0\u5fc6\u3002",
     "category": "memory",
     "maintainer": "ChatLab",
     "tags": [
@@ -1359,7 +1359,7 @@
   {
     "name": "agent-device",
     "repo": "callstack/agent-device",
-    "description": "CLI that lets AI agents drive real iOS and Android devices — taps, text input, screenshots, and app control for mobile automation.",
+    "description": "CLI that lets AI agents drive real iOS and Android devices \u2014 taps, text input, screenshots, and app control for mobile automation.",
     "category": "embodied",
     "maintainer": "callstack",
     "tags": [
@@ -1822,5 +1822,18 @@
       "self-evolving-agents"
     ],
     "stars": 3
+  },
+  {
+    "name": "Health Vietnam",
+    "repo": "healthvietnam/healthvietnam.com",
+    "description": "Zero-auth multilingual medical reference & clinical calculator agent endpoint implementing Streamable HTTP MCP (https://healthvietnam.com/mcp, 12 read-only tools, 60 clinical calculators, 52 health quizzes across 14 languages), A2A Agent Card (/.well-known/agent-card.json), WebMCP, AGENTS.md (https://healthvietnam.com/agents.md), and llms.txt.",
+    "category": "protocols",
+    "maintainer": "healthvietnam",
+    "tags": [
+      "mcp",
+      "a2a",
+      "open-source"
+    ],
+    "stars": 7
   }
 ]
