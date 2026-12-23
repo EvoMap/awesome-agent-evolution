@@ -263,6 +263,7 @@ Projects connecting AI agents to physical devices, robotics, and real-world envi
 - [Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction](https://arxiv.org/abs/2611.10439v1) (arXiv'26) - MixUA distills independent user-agent trajectories into user-agent, user, agent, or global memory scopes to support experience transfer under privacy constraints.
 - [Survival is the Only Reward: Sustainable Self-Training Through Environment-Mediated Selection](https://arxiv.org/abs/2601.12310v3) (arXiv'26) - Negative-space learning in containerised Linux sandboxes where only coding trajectories that persistently free storage space without breaking the environment feed iterative LoRA SFT, without a reward model, human labels, or LLM judge.
 - [Aspire: Can Models Self-Evolve from Vague Goals?](https://arxiv.org/abs/2608.31111) (arXiv'26) - Tests how agents update model weights or their harness from a broad goal while downstream evaluation tasks stay hidden.
+- [S3Gym: Can LLMs Turn Self-Testing and Self-Judging into Self-Improvement?](https://arxiv.org/abs/2608.31100) (arXiv'26) - Interactive benchmark across seven text-based games with executable verifiers testing self-testing, self-judging, and self-improvement via history, summary memory, and training.
 
 ### Memory Optimization
 
