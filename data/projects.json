@@ -237,9 +237,9 @@
     "stars": 3099
   },
   {
-    "name": "EverMemOS",
+    "name": "EverOS",
     "repo": "EverMind-AI/EverOS",
-    "description": "Long-term memory for 24/7 AI agents across LLMs and platforms.",
+    "description": "Shared, local-first Markdown memory for AI agents with SQLite and LanceDB indexes, MCP/plugins, and reusable SKILL.md files.",
     "category": "memory",
     "maintainer": "EverMind-AI",
     "tags": [
@@ -247,7 +247,8 @@
       "cross-platform",
       "persistent"
     ],
-    "stars": 14139
+    "stars": 14139,
+    "paper": "https://arxiv.org/abs/2601.02163"
   },
   {
     "name": "ReMe",
