@@ -1836,5 +1836,19 @@
       "open-source"
     ],
     "stars": 1270
+  },
+  {
+    "name": "AIDE",
+    "repo": "WecoAI/aideml",
+    "description": "Uses tree search to explore machine learning code and refine promising solutions.",
+    "category": "coding",
+    "maintainer": "WecoAI",
+    "tags": [
+      "coding-agents",
+      "research",
+      "open-source"
+    ],
+    "stars": 1671,
+    "paper": "https://arxiv.org/abs/2502.13138"
   }
 ]
