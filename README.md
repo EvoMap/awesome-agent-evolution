@@ -88,6 +88,7 @@ Vector, graph, episodic, and hybrid memory architectures for persistent agent co
 - [**deja-vu**](https://github.com/vshulcz/deja-vu#readme) - Local cross-agent session memory that indexes existing coding-agent transcripts for search, handoff, and code recovery via CLI and MCP. by [@vshulcz](https://github.com/vshulcz) (1,975 stars)
 - [**nocturne_memory**](https://github.com/Dataojitori/nocturne_memory#readme) - Lightweight, rollbackable Long-Term Memory Server for MCP Agents with graph-like structured memory. by [@Dataojitori](https://github.com/Dataojitori) (1,458 stars)
 - [**Awesome-AI-Memory**](https://github.com/IAAR-Shanghai/Awesome-AI-Memory#readme) - Curated knowledge base on AI memory for LLMs and agents, covering long-term memory, reasoning, retrieval, and system design. by [@IAAR-Shanghai](https://github.com/IAAR-Shanghai) (1,344 stars)
+- [**Mirabase**](https://github.com/mirabase/mirabase#readme) - Open-source context system where memories from versioned files and conversations cite their source version and sentence and update when a file changes; each task gets one cited context pack. by [@mirabase](https://github.com/mirabase) (1,270 stars)
 - [**Mem9**](https://github.com/mem9-ai/mem9#readme) - Unlimited persistent memory layer for AI agents. Cloud-synced memory across sessions and tools. by [@mem9-ai](https://github.com/mem9-ai) (1,238 stars)
 - [**Awesome-Agent-Memory**](https://github.com/TeleAI-UAGI/Awesome-Agent-Memory#readme) - Curated systems, benchmarks, and papers on memory for LLMs/MLLMs -- long-term context, retrieval, and reasoning. by [@TeleAI-UAGI](https://github.com/TeleAI-UAGI) (763 stars)
 - [**MemSkill**](https://github.com/ViktorAxelsen/MemSkill#readme) - Learning and evolving memory skills for self-evolving agents. Meta-memory that determines what to extract, remember, and forget. by [@ViktorAxelsen](https://github.com/ViktorAxelsen) (632 stars)
@@ -263,6 +264,7 @@ Projects connecting AI agents to physical devices, robotics, and real-world envi
 - [Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction](https://arxiv.org/abs/2611.10439v1) (arXiv'26) - MixUA distills independent user-agent trajectories into user-agent, user, agent, or global memory scopes to support experience transfer under privacy constraints.
 - [Survival is the Only Reward: Sustainable Self-Training Through Environment-Mediated Selection](https://arxiv.org/abs/2601.12310v3) (arXiv'26) - Negative-space learning in containerised Linux sandboxes where only coding trajectories that persistently free storage space without breaking the environment feed iterative LoRA SFT, without a reward model, human labels, or LLM judge.
 - [Aspire: Can Models Self-Evolve from Vague Goals?](https://arxiv.org/abs/2608.31111) (arXiv'26) - Tests how agents update model weights or their harness from a broad goal while downstream evaluation tasks stay hidden.
+- [S3Gym: Can LLMs Turn Self-Testing and Self-Judging into Self-Improvement?](https://arxiv.org/abs/2608.31100) (arXiv'26) - Interactive benchmark across seven text-based games with executable verifiers testing self-testing, self-judging, and self-improvement via history, summary memory, and training.
 - [AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation](https://arxiv.org/abs/2609.35530) (ICLR'27) - A coding agent rewrites the agent harness around a frozen image generator, with separate tasks for feedback and for candidate selection. Raises FLUX.2 klein 4B from 5.72 to 7.37 on held-out MultiBanana tasks.
 
 ### Memory Optimization
@@ -293,6 +295,7 @@ Projects connecting AI agents to physical devices, robotics, and real-world envi
 - [CREATOR: Tool Creation for Disentangling Abstract and Concrete Reasoning](https://arxiv.org/abs/2305.14318) (EMNLP'23) - Agents that create their own tools.
 - [ToolRL: Reward is All Tool Learning Needs](https://arxiv.org/abs/2504.13958) (arXiv'25) - Reinforcement learning for tool use optimization.
 - [SwarmEvolve: Latent Agent Swarms for Evolutionary Discovery and Optimization](https://arxiv.org/abs/2611.08483v1) (arXiv'26) - Evolves programs with swarms of latent agents that share KV caches instead of text. Reports a median 3–8 minutes to reach the baselines' 60-minute scores across 21 problems. [Benchmarks](https://github.com/Qile-J/SwarmEvolve) (framework code not yet released).
+- [Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization](https://arxiv.org/abs/2609.34151) (arXiv'26) - Evolves persistent task-specific tool spaces without updating model weights by scoring each tool from how much answer likelihood changes when its observed output is removed.
 
 ### Reasoning and Planning
 
