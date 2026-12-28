@@ -77,7 +77,7 @@ Vector, graph, episodic, and hybrid memory architectures for persistent agent co
 - [**Letta**](https://github.com/letta-ai/letta#readme) - Platform for building stateful agents with advanced self-editing memory. Formerly MemGPT. by [@letta-ai](https://github.com/letta-ai) (25,803 stars)
 - [**Memvid**](https://github.com/memvid/memvid#readme) - Single-file memory layer for AI Agents in Rust. +35% SOTA on LoCoMo with ultra-low latency (0.025ms P50). by [@memvid](https://github.com/memvid) (17,467 stars)
 - [**memU**](https://github.com/NevaMind-AI/memU#readme) - Memory system for 24/7 proactive agents. Persistent memory across sessions and platforms. by [@NevaMind-AI](https://github.com/NevaMind-AI) (14,684 stars)
-- [**EverMemOS**](https://github.com/EverMind-AI/EverOS#readme) - Long-term memory for 24/7 AI agents across LLMs and platforms. by [@EverMind-AI](https://github.com/EverMind-AI) (14,139 stars)
+- [**EverOS**](https://github.com/EverMind-AI/EverOS#readme) - Shared, local-first Markdown memory for AI agents with SQLite and LanceDB indexes, MCP/plugins, and reusable SKILL.md files. by [@EverMind-AI](https://github.com/EverMind-AI) (14,139 stars)
 - [**holaOS**](https://github.com/holaboss-ai/holaOS#readme) - Agent environment for long-horizon work, continuity, and self-evolution. by [@holaboss-ai](https://github.com/holaboss-ai) (11,258 stars)
 - [**honcho**](https://github.com/plastic-labs/honcho#readme) - Memory library for building stateful agents with user context management. by [@plastic-labs](https://github.com/plastic-labs) (8,592 stars)
 - [**ChatLab**](https://github.com/ChatLab/ChatLab#readme) - Rediscover your social memories with local, AI-powered analysis. 本地化的聊天记录分析工具，通过 AI Agent 回顾你的社交记忆。. by [@ChatLab](https://github.com/ChatLab) (7,825 stars)
@@ -278,6 +278,7 @@ Projects connecting AI agents to physical devices, robotics, and real-world envi
 - [MemoryBank: Enhancing Large Language Models with Long-Term Memory](https://arxiv.org/abs/2305.10250) (AAAI'24) - Structured long-term memory for LLMs.
 - [Compress to Impress](https://aclanthology.org/2025.coling-main.51/) (COLING'25) - Compression-based memory for extended dialogues.
 - [EviLoom: Query-Time Evidence Weaving from Multimodal Memory](https://arxiv.org/abs/2612.26268) (arXiv'26) - Decides which memory records to combine and which visual details to read only after the question is known. Up to 3.8 points higher overall score on ATM-Bench, with at least 5.6x lower online cost than the strongest baselines.
+- [Compaction, Decay and Reinforcement in a Two-Tier Conversational Memory](https://arxiv.org/abs/2611.09807) (arXiv'26) - Two-tier memory (NMAFC) that compacts turns into atomic facts with exponential decay, retrieval reinforcement, and superseded-fact archiving. Beats a paired RAG baseline on LoCoMo by 6.8 points across the four scored categories (71.4% vs 64.6%, 34% fewer prompt tokens), and leads by a non-significant 2.0 points with the adversarial set included.
 
 ### Prompt and Behaviour Evolution
 
