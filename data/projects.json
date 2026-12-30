@@ -10,7 +10,7 @@
       "agent-os",
       "evolution"
     ],
-    "stars": 20005
+    "stars": 20027
   },
   {
     "name": "SuperAGI",
@@ -23,7 +23,7 @@
       "self-improvement",
       "dev-tools"
     ],
-    "stars": 17765
+    "stars": 17764
   },
   {
     "name": "Agent Zero",
@@ -36,7 +36,7 @@
       "general-purpose",
       "learning"
     ],
-    "stars": 20210
+    "stars": 20253
   },
   {
     "name": "OpenEvolve",
@@ -49,7 +49,7 @@
       "alphaevolve",
       "open-source"
     ],
-    "stars": 8094
+    "stars": 8155
   },
   {
     "name": "Agents (aiwaves)",
@@ -62,7 +62,7 @@
       "autonomous",
       "data-centric"
     ],
-    "stars": 5964
+    "stars": 5963
   },
   {
     "name": "EvoAgentX",
@@ -75,7 +75,7 @@
       "prompt-optimization",
       "automated"
     ],
-    "stars": 3473
+    "stars": 3479
   },
   {
     "name": "HyperAgents",
@@ -88,7 +88,7 @@
       "self-improving",
       "meta-research"
     ],
-    "stars": 3002
+    "stars": 3019
   },
   {
     "name": "evolver",
@@ -101,7 +101,7 @@
       "self-evolution",
       "genome"
     ],
-    "stars": 8729
+    "stars": 8731
   },
   {
     "name": "Agent0",
@@ -114,7 +114,7 @@
       "curriculum-learning",
       "research"
     ],
-    "stars": 1299,
+    "stars": 1298,
     "paper": "https://arxiv.org/abs/2511.16043"
   },
   {
@@ -128,7 +128,7 @@
       "self-evolving",
       "open-source"
     ],
-    "stars": 1837,
+    "stars": 1861,
     "paper": "https://arxiv.org/abs/2608.08311"
   },
   {
@@ -142,7 +142,7 @@
       "domain-agnostic",
       "benchmark-leader"
     ],
-    "stars": 883
+    "stars": 888
   },
   {
     "name": "SEAgent",
@@ -155,7 +155,7 @@
       "computer-use",
       "autonomous-learning"
     ],
-    "stars": 267
+    "stars": 266
   },
   {
     "name": "Mem0",
@@ -168,7 +168,7 @@
       "scalable",
       "personalized"
     ],
-    "stars": 70858,
+    "stars": 71154,
     "paper": "https://arxiv.org/abs/2504.19413"
   },
   {
@@ -182,7 +182,7 @@
       "self-editing",
       "memgpt"
     ],
-    "stars": 25803
+    "stars": 25871
   },
   {
     "name": "Cognee",
@@ -195,7 +195,7 @@
       "unstructured-data",
       "ai-memory"
     ],
-    "stars": 34142
+    "stars": 34305
   },
   {
     "name": "Memvid",
@@ -208,7 +208,7 @@
       "serverless",
       "low-latency"
     ],
-    "stars": 17467
+    "stars": 17578
   },
   {
     "name": "memU",
@@ -221,7 +221,7 @@
       "persistent",
       "cross-platform"
     ],
-    "stars": 14684
+    "stars": 14700
   },
   {
     "name": "MemMachine",
@@ -234,7 +234,7 @@
       "episodic",
       "graph-based"
     ],
-    "stars": 3099
+    "stars": 3103
   },
   {
     "name": "EverOS",
@@ -247,7 +247,7 @@
       "cross-platform",
       "persistent"
     ],
-    "stars": 14139,
+    "stars": 14233,
     "paper": "https://arxiv.org/abs/2601.02163"
   },
   {
@@ -261,7 +261,7 @@
       "vector-based",
       "benchmark-leader"
     ],
-    "stars": 3948
+    "stars": 3977
   },
   {
     "name": "deja-vu",
@@ -274,7 +274,7 @@
       "coding-agents",
       "mcp"
     ],
-    "stars": 1975
+    "stars": 2053
   },
   {
     "name": "nocturne_memory",
@@ -313,7 +313,7 @@
       "knowledge-base",
       "research"
     ],
-    "stars": 1344
+    "stars": 1347
   },
   {
     "name": "TeleMem",
@@ -326,7 +326,7 @@
       "multimodal",
       "high-performance"
     ],
-    "stars": 499,
+    "stars": 502,
     "paper": "https://arxiv.org/abs/2601.06037"
   },
   {
@@ -353,7 +353,7 @@
       "benchmarks",
       "research"
     ],
-    "stars": 763
+    "stars": 769
   },
   {
     "name": "Google A2A",
@@ -366,7 +366,7 @@
       "google",
       "standard"
     ],
-    "stars": 27051
+    "stars": 27124
   },
   {
     "name": "mcp-use",
@@ -379,7 +379,7 @@
       "fullstack",
       "chatgpt"
     ],
-    "stars": 11095
+    "stars": 11118
   },
   {
     "name": "GEP MCP Server",
@@ -405,7 +405,7 @@
       "composable",
       "memory"
     ],
-    "stars": 151113
+    "stars": 151340
   },
   {
     "name": "OpenHands",
@@ -418,7 +418,7 @@
       "autonomous",
       "generalist"
     ],
-    "stars": 96155
+    "stars": 96688
   },
   {
     "name": "AgenticSeek",
@@ -431,7 +431,7 @@
       "autonomous",
       "no-api-keys"
     ],
-    "stars": 27764
+    "stars": 27782
   },
   {
     "name": "Coze Studio",
@@ -444,7 +444,7 @@
       "debugging",
       "deployment"
     ],
-    "stars": 21865
+    "stars": 21879
   },
   {
     "name": "Google ADK",
@@ -457,7 +457,7 @@
       "python",
       "deployment"
     ],
-    "stars": 22797
+    "stars": 22885
   },
   {
     "name": "Parlant",
@@ -470,7 +470,7 @@
       "context-engineering",
       "control-layer"
     ],
-    "stars": 18421
+    "stars": 18426
   },
   {
     "name": "PydanticAI",
@@ -483,7 +483,7 @@
       "structured-outputs",
       "pydantic"
     ],
-    "stars": 21879
+    "stars": 22008
   },
   {
     "name": "CoPaw",
@@ -496,7 +496,7 @@
       "personal-agent",
       "workstation"
     ],
-    "stars": 38676
+    "stars": 38833
   },
   {
     "name": "MS-Agent",
@@ -509,7 +509,7 @@
       "deep-research",
       "lightweight"
     ],
-    "stars": 4448
+    "stars": 4453
   },
   {
     "name": "Claude Code",
@@ -522,7 +522,7 @@
       "anthropic",
       "agentic"
     ],
-    "stars": 160167
+    "stars": 160950
   },
   {
     "name": "Codex",
@@ -535,7 +535,7 @@
       "OpenAI",
       "local"
     ],
-    "stars": 139716
+    "stars": 140639
   },
   {
     "name": "Aider",
@@ -548,7 +548,7 @@
       "terminal",
       "git-integration"
     ],
-    "stars": 50567
+    "stars": 50650
   },
   {
     "name": "Devika",
@@ -561,7 +561,7 @@
       "devin-alternative",
       "autonomous"
     ],
-    "stars": 19538
+    "stars": 19541
   },
   {
     "name": "SWE-Agent",
@@ -574,7 +574,7 @@
       "swe-bench",
       "automated-fix"
     ],
-    "stars": 21022
+    "stars": 21051
   },
   {
     "name": "Plandex",
@@ -587,7 +587,7 @@
       "persistent-context",
       "complex-tasks"
     ],
-    "stars": 15937
+    "stars": 15944
   },
   {
     "name": "Trae Agent",
@@ -600,7 +600,7 @@
       "general-purpose",
       "software-engineering"
     ],
-    "stars": 12261
+    "stars": 12260
   },
   {
     "name": "Open SWE",
@@ -613,7 +613,7 @@
       "langchain",
       "open-source"
     ],
-    "stars": 11348
+    "stars": 11375
   },
   {
     "name": "Mini-SWE-Agent",
@@ -626,7 +626,7 @@
       "swe-bench",
       "lightweight"
     ],
-    "stars": 10810
+    "stars": 11014
   },
   {
     "name": "Reflexion",
@@ -639,7 +639,7 @@
       "reinforcement-learning",
       "reasoning"
     ],
-    "stars": 3474,
+    "stars": 3476,
     "paper": "https://arxiv.org/abs/2303.11366"
   },
   {
@@ -653,7 +653,7 @@
       "red-teaming",
       "testing"
     ],
-    "stars": 28751
+    "stars": 29024
   },
   {
     "name": "TextGrad",
@@ -666,7 +666,7 @@
       "optimization",
       "nature-published"
     ],
-    "stars": 3817,
+    "stars": 3824,
     "paper": "https://arxiv.org/abs/2406.07496"
   },
   {
@@ -680,7 +680,7 @@
       "nvidia",
       "policy-engine"
     ],
-    "stars": 7757
+    "stars": 7898
   },
   {
     "name": "Open-AutoGLM",
@@ -693,7 +693,7 @@
       "mobile",
       "automate"
     ],
-    "stars": 26828
+    "stars": 26875
   },
   {
     "name": "LeRobot",
@@ -705,7 +705,7 @@
       "pytorch",
       "hugging-face"
     ],
-    "stars": 29641,
+    "stars": 29793,
     "maintainer": "huggingface"
   },
   {
@@ -719,7 +719,7 @@
       "web-automation",
       "chrome-extension"
     ],
-    "stars": 14645
+    "stars": 14702
   },
   {
     "name": "MobileBuildMCP",
@@ -732,7 +732,7 @@
       "ios",
       "macos"
     ],
-    "stars": 6683
+    "stars": 6707
   },
   {
     "name": "Mobile MCP",
@@ -745,7 +745,7 @@
       "automation",
       "mcp"
     ],
-    "stars": 11530
+    "stars": 11687
   },
   {
     "name": "ROS-LLM",
@@ -771,7 +771,7 @@
       "research",
       "comprehensive"
     ],
-    "stars": 2545
+    "stars": 2547
   },
   {
     "name": "dify",
@@ -784,7 +784,7 @@
       "agentic-ai",
       "agentic-framework"
     ],
-    "stars": 163566
+    "stars": 163964
   },
   {
     "name": "MetaGPT",
@@ -797,7 +797,7 @@
       "gpt",
       "llm"
     ],
-    "stars": 71848
+    "stars": 71890
   },
   {
     "name": "crewAI",
@@ -810,7 +810,7 @@
       "ai",
       "ai-agents"
     ],
-    "stars": 62151
+    "stars": 62395
   },
   {
     "name": "goose",
@@ -823,7 +823,7 @@
       "ai",
       "ai-agents"
     ],
-    "stars": 58089
+    "stars": 58376
   },
   {
     "name": "langgraph",
@@ -836,7 +836,7 @@
       "ai",
       "ai-agents"
     ],
-    "stars": 46670
+    "stars": 46992
   },
   {
     "name": "haystack",
@@ -849,7 +849,7 @@
       "agents",
       "ai"
     ],
-    "stars": 27304
+    "stars": 27348
   },
   {
     "name": "agentscope",
@@ -862,7 +862,7 @@
       "chatbot",
       "large-language-models"
     ],
-    "stars": 37911
+    "stars": 38161
   },
   {
     "name": "mastra",
@@ -875,7 +875,7 @@
       "ai",
       "chatbots"
     ],
-    "stars": 30344
+    "stars": 30428
   },
   {
     "name": "swarm",
@@ -888,7 +888,7 @@
       "orchestration",
       "educational"
     ],
-    "stars": 22354
+    "stars": 22409
   },
   {
     "name": "openai-agents-python",
@@ -901,7 +901,7 @@
       "ai",
       "framework"
     ],
-    "stars": 31497
+    "stars": 31671
   },
   {
     "name": "camel",
@@ -914,7 +914,7 @@
       "ai-societies",
       "artificial-intelligence"
     ],
-    "stars": 18155
+    "stars": 18177
   },
   {
     "name": "ten-framework",
@@ -927,7 +927,7 @@
       "multi-modal",
       "real-time"
     ],
-    "stars": 11284
+    "stars": 11296
   },
   {
     "name": "agents",
@@ -940,7 +940,7 @@
       "ai",
       "openai"
     ],
-    "stars": 15996
+    "stars": 16121
   },
   {
     "name": "agent-skills",
@@ -953,7 +953,7 @@
       "antigravity",
       "antigravity-ide"
     ],
-    "stars": 126327
+    "stars": 127471
   },
   {
     "name": "MindSearch",
@@ -966,7 +966,7 @@
       "gpt",
       "llm"
     ],
-    "stars": 6941
+    "stars": 6942
   },
   {
     "name": "PraisonAI",
@@ -979,7 +979,7 @@
       "ai",
       "ai-agent-framework"
     ],
-    "stars": 10615
+    "stars": 10647
   },
   {
     "name": "swarms",
@@ -992,7 +992,7 @@
       "agentic-workflow",
       "agents"
     ],
-    "stars": 7481
+    "stars": 7503
   },
   {
     "name": "open-multi-agent",
@@ -1005,7 +1005,7 @@
       "ai-agents",
       "anthropic"
     ],
-    "stars": 7191
+    "stars": 7207
   },
   {
     "name": "agency-swarm",
@@ -1018,7 +1018,7 @@
       "orchestration",
       "role-based"
     ],
-    "stars": 4663
+    "stars": 4668
   },
   {
     "name": "BotSharp",
@@ -1031,7 +1031,7 @@
       "chatbot",
       "multi-agent"
     ],
-    "stars": 3125
+    "stars": 3127
   },
   {
     "name": "LLMStack",
@@ -1044,7 +1044,7 @@
       "ai",
       "ai-agents-framework"
     ],
-    "stars": 2305
+    "stars": 2307
   },
   {
     "name": "agentUniverse",
@@ -1057,7 +1057,7 @@
       "ai",
       "ai-agents"
     ],
-    "stars": 2444
+    "stars": 2445
   },
   {
     "name": "GoClaw",
@@ -1070,7 +1070,7 @@
       "ai-agent",
       "ai-gateway"
     ],
-    "stars": 3744
+    "stars": 3748
   },
   {
     "name": "memgraph",
@@ -1083,7 +1083,7 @@
       "ai-agents",
       "ai-memory"
     ],
-    "stars": 4714
+    "stars": 4718
   },
   {
     "name": "GenAI Agents",
@@ -1096,7 +1096,7 @@
       "ai",
       "ai-agents"
     ],
-    "stars": 25366
+    "stars": 25441
   },
   {
     "name": "PySpur",
@@ -1109,7 +1109,7 @@
       "agents",
       "ai"
     ],
-    "stars": 5812
+    "stars": 5818
   },
   {
     "name": "CowAgent",
@@ -1122,7 +1122,7 @@
       "ai-agent",
       "chatgpt-on-wechat"
     ],
-    "stars": 48466
+    "stars": 48594
   },
   {
     "name": "honcho",
@@ -1135,7 +1135,7 @@
       "ai",
       "ai-agents"
     ],
-    "stars": 8592
+    "stars": 8642
   },
   {
     "name": "holaOS",
@@ -1148,7 +1148,7 @@
       "agent-harness",
       "agent-runtime"
     ],
-    "stars": 11258
+    "stars": 11261
   },
   {
     "name": "Taste-Skill",
@@ -1161,7 +1161,7 @@
       "ai",
       "coding"
     ],
-    "stars": 132564
+    "stars": 135121
   },
   {
     "name": "Agent-Squad",
@@ -1174,7 +1174,7 @@
       "agents",
       "ai-agents"
     ],
-    "stars": 7821
+    "stars": 7826
   },
   {
     "name": "Sage",
@@ -1187,7 +1187,7 @@
       "ai",
       "llm"
     ],
-    "stars": 1217
+    "stars": 1222
   },
   {
     "name": "ChatLab",
@@ -1200,7 +1200,7 @@
       "chat-analysis",
       "chat-history"
     ],
-    "stars": 7825
+    "stars": 7852
   },
   {
     "name": "Golutra",
@@ -1213,7 +1213,7 @@
       "ai",
       "automation"
     ],
-    "stars": 3891
+    "stars": 3897
   },
   {
     "name": "ViteMCP",
@@ -1225,7 +1225,7 @@
       "mcp",
       "sse"
     ],
-    "stars": 3294
+    "stars": 3295
   },
   {
     "name": "Vibe-Trading",
@@ -1238,7 +1238,7 @@
       "algorithmic-trading",
       "backtesting"
     ],
-    "stars": 42623
+    "stars": 44905
   },
   {
     "name": "agno",
@@ -1251,7 +1251,7 @@
       "ai",
       "ai-agents"
     ],
-    "stars": 43584
+    "stars": 43656
   },
   {
     "name": "context-mode",
@@ -1264,7 +1264,7 @@
       "claude",
       "claude-code"
     ],
-    "stars": 43990
+    "stars": 45249
   },
   {
     "name": "openagent",
@@ -1277,7 +1277,7 @@
       "agent",
       "agentic"
     ],
-    "stars": 5795
+    "stars": 5805
   },
   {
     "name": "datachain",
@@ -1303,7 +1303,7 @@
       "ide",
       "human-in-the-loop"
     ],
-    "stars": 72308
+    "stars": 72438
   },
   {
     "name": "Pi",
@@ -1316,7 +1316,7 @@
       "agent-harness",
       "multi-provider"
     ],
-    "stars": 128643
+    "stars": 130557
   },
   {
     "name": "Qwen Code",
@@ -1329,7 +1329,7 @@
       "terminal",
       "qwen"
     ],
-    "stars": 31534
+    "stars": 31691
   },
   {
     "name": "agentmemory",
@@ -1342,7 +1342,7 @@
       "agents",
       "ai"
     ],
-    "stars": 31060
+    "stars": 31192
   },
   {
     "name": "TencentDB Agent Memory",
@@ -1355,7 +1355,7 @@
       "ai-agent",
       "embedding"
     ],
-    "stars": 31630
+    "stars": 31744
   },
   {
     "name": "agent-device",
@@ -1368,7 +1368,7 @@
       "agentic-ai",
       "agents"
     ],
-    "stars": 5857
+    "stars": 5934
   },
   {
     "name": "SIA",
@@ -1381,7 +1381,7 @@
       "evaluation",
       "optimization"
     ],
-    "stars": 2183
+    "stars": 2185
   },
   {
     "name": "arcade-mcp",
@@ -1394,7 +1394,7 @@
       "arcade",
       "arcade-ai"
     ],
-    "stars": 1124
+    "stars": 1129
   },
   {
     "name": "AgentDoG",
@@ -1407,7 +1407,7 @@
       "guardrails",
       "runtime"
     ],
-    "stars": 1190
+    "stars": 1337
   },
   {
     "name": "RAI",
@@ -1420,7 +1420,7 @@
       "ai-agents-framework",
       "embodied-agent"
     ],
-    "stars": 645
+    "stars": 655
   },
   {
     "name": "A2A x402",
@@ -1433,7 +1433,7 @@
       "payments",
       "protocol"
     ],
-    "stars": 575
+    "stars": 576
   },
   {
     "name": "agent-qa",
@@ -1446,7 +1446,7 @@
       "memory",
       "source-available"
     ],
-    "stars": 845
+    "stars": 848
   },
   {
     "name": "Orkas",
@@ -1459,7 +1459,7 @@
       "multi-agent",
       "skill-memory"
     ],
-    "stars": 6476
+    "stars": 5538
   },
   {
     "name": "Reef",
@@ -1472,7 +1472,7 @@
       "continual-learning",
       "agent-infrastructure"
     ],
-    "stars": 7617
+    "stars": 7625
   },
   {
     "name": "Autohand Code",
@@ -1485,7 +1485,7 @@
       "self-evolving",
       "coding-agent"
     ],
-    "stars": 227
+    "stars": 228
   },
   {
     "name": "Orbi",
@@ -1498,7 +1498,7 @@
       "coding-agent",
       "github-issues"
     ],
-    "stars": 273
+    "stars": 276
   },
   {
     "name": "SandBase Harness",
@@ -1511,7 +1511,7 @@
       "mcp",
       "open-source"
     ],
-    "stars": 643
+    "stars": 645
   },
   {
     "name": "Caura",
@@ -1524,7 +1524,7 @@
       "mcp",
       "open-source"
     ],
-    "stars": 581
+    "stars": 587
   },
   {
     "name": "AgentDescent",
@@ -1537,7 +1537,7 @@
       "self-improving",
       "research"
     ],
-    "stars": 20
+    "stars": 23
   },
   {
     "name": "Frink",
@@ -1575,7 +1575,7 @@
       "provenance",
       "open-source"
     ],
-    "stars": 251
+    "stars": 254
   },
   {
     "name": "Mnemoverse",
@@ -1588,7 +1588,7 @@
       "open-source",
       "memory"
     ],
-    "stars": 31
+    "stars": 33
   },
   {
     "name": "ClickHouse Loom",
@@ -1601,7 +1601,7 @@
       "open-source",
       "multi-agent"
     ],
-    "stars": 393
+    "stars": 411
   },
   {
     "name": "OrcaReplay",
@@ -1614,7 +1614,7 @@
       "observability",
       "cli"
     ],
-    "stars": 1245
+    "stars": 1252
   },
   {
     "name": "Ivy Tendril",
@@ -1627,7 +1627,7 @@
       "agent-orchestration",
       "source-available"
     ],
-    "stars": 209
+    "stars": 211
   },
   {
     "name": "Kongnitive EdgeMCP",
@@ -1666,7 +1666,7 @@
       "safety",
       "rust"
     ],
-    "stars": 26
+    "stars": 27
   },
   {
     "name": "Memory Poisoning Lab",
@@ -1679,7 +1679,7 @@
       "safety",
       "education"
     ],
-    "stars": 1
+    "stars": 2
   },
   {
     "name": "AlphaSift",
@@ -1692,7 +1692,7 @@
       "guardrails",
       "walk-forward"
     ],
-    "stars": 820
+    "stars": 850
   },
   {
     "name": "Letta Code",
@@ -1705,7 +1705,7 @@
       "memory",
       "coding-agent"
     ],
-    "stars": 4058
+    "stars": 4101
   },
   {
     "name": "cc-safety-net",
@@ -1718,7 +1718,7 @@
       "guardrails",
       "coding-agents"
     ],
-    "stars": 2279
+    "stars": 2328
   },
   {
     "name": "EvoOntology",
@@ -1731,7 +1731,7 @@
       "ontology",
       "data-agents"
     ],
-    "stars": 1454
+    "stars": 1482
   },
   {
     "name": "AntOmniEvo",
@@ -1744,7 +1744,7 @@
       "optimization",
       "algorithms"
     ],
-    "stars": 1233
+    "stars": 1234
   },
   {
     "name": "Habitat",
@@ -1757,7 +1757,7 @@
       "activation-steering",
       "lora"
     ],
-    "stars": 17
+    "stars": 20
   },
   {
     "name": "OpenGCUA",
@@ -1783,7 +1783,7 @@
       "code-evolution",
       "optimization"
     ],
-    "stars": 549
+    "stars": 552
   },
   {
     "name": "AI-Driven Dev",
@@ -1796,7 +1796,7 @@
       "harness",
       "open-source"
     ],
-    "stars": 612
+    "stars": 614
   },
   {
     "name": "Lobu",
@@ -1809,7 +1809,7 @@
       "ontology",
       "mcp"
     ],
-    "stars": 245
+    "stars": 254
   },
   {
     "name": "EvoPrivacy",
@@ -1835,6 +1835,6 @@
       "multi-agent",
       "open-source"
     ],
-    "stars": 1270
+    "stars": 2091
   }
 ]
