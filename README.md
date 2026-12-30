@@ -266,6 +266,7 @@ Projects connecting AI agents to physical devices, robotics, and real-world envi
 - [Aspire: Can Models Self-Evolve from Vague Goals?](https://arxiv.org/abs/2608.31111) (arXiv'26) - Tests how agents update model weights or their harness from a broad goal while downstream evaluation tasks stay hidden.
 - [S3Gym: Can LLMs Turn Self-Testing and Self-Judging into Self-Improvement?](https://arxiv.org/abs/2608.31100) (arXiv'26) - Interactive benchmark across seven text-based games with executable verifiers testing self-testing, self-judging, and self-improvement via history, summary memory, and training.
 - [AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation](https://arxiv.org/abs/2609.35530) (ICLR'27) - A coding agent rewrites the agent harness around a frozen image generator, with separate tasks for feedback and for candidate selection. Raises FLUX.2 klein 4B from 5.72 to 7.37 on held-out MultiBanana tasks.
+- [OpenSkill: Open-World Self-Evolution for LLM Agents](https://arxiv.org/abs/2606.06741) (arXiv'26) - Bootstraps open-world self-evolution without target-task supervision by acquiring knowledge and verification anchors from documentation, repositories, and the web to synthesize and refine transferable skills.
 
 ### Memory Optimization
 
