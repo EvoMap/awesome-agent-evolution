@@ -1836,5 +1836,18 @@
       "open-source"
     ],
     "stars": 2091
+  },
+  {
+    "name": "Wise Memory (wisemem)",
+    "repo": "skyzer/wise-memory-self-improvement-memory",
+    "description": "Zero-dependency Python experiment and model-switch memory log for coding agents implementing Self-Improvement Memory (arXiv:2611.18856) with pre-edit hooks, regression gating, and a read-only-by-default MCP server.",
+    "category": "memory",
+    "maintainer": "skyzer",
+    "tags": [
+      "agent-memory",
+      "self-improvement",
+      "mcp"
+    ],
+    "stars": 1
   }
 ]

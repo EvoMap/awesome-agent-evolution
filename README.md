@@ -99,6 +99,7 @@ Vector, graph, episodic, and hybrid memory architectures for persistent agent co
 - [**Lobu**](https://github.com/lobu-ai/lobu#readme) - Open-source context layer and ontology for AI agents that defines entities, relationships, segments, and metrics once so every agent reads them the same way, with shared permission-aware memory, live tools, and durable Automations. by [@lobu-ai](https://github.com/lobu-ai) (254 stars)
 - [**Mnemoverse**](https://github.com/mnemoverse/mcp-memory-server#readme) - Persistent memory for AI agents over MCP. Hosted remote server with OAuth or local npx with a key; recall is re-ranked by feedback on whether a memory helped. by [@mnemoverse](https://github.com/mnemoverse) (33 stars)
 - [**Awareness Local**](https://github.com/everest-an/Awareness-Market#readme) - Local-first MCP memory server for AI coding agents with Markdown-backed cross-session memory, SQLite FTS5, and local embedding retrieval. by [@everest-an](https://github.com/everest-an) (13 stars)
+- [**Wise Memory (wisemem)**](https://github.com/skyzer/wise-memory-self-improvement-memory#readme) - Zero-dependency Python experiment and model-switch memory log for coding agents implementing Self-Improvement Memory (arXiv:2611.18856) with pre-edit hooks, regression gating, and a read-only-by-default MCP server. by [@skyzer](https://github.com/skyzer) (1 star)
 <!-- /AUTOGEN:memory -->
 
 ## Agent-to-Agent Protocols
