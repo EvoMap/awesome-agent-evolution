@@ -141,6 +141,7 @@ Platforms and tools for building, deploying, and managing AI agents.
 - [**PySpur**](https://github.com/PySpur-Dev/pyspur#readme) - Visual playground for agentic workflows with rapid iteration on multi-agent pipelines. by [@PySpur-Dev](https://github.com/PySpur-Dev) (5,818 stars)
 - [**MS-Agent**](https://github.com/modelscope/ms-agent#readme) - Lightweight framework by ModelScope to empower agentic execution of complex tasks with memory and deep research. by [@modelscope](https://github.com/modelscope) (4,453 stars)
 - [**SandBase Harness**](https://github.com/sandbaseai/sandbase-harness#readme) - Local-first, self-hosted AI agent runtime with sandboxed sessions, MCP tool governance, persistent memory, credentials, audit and replay, and a local Console. by [@sandbaseai](https://github.com/sandbaseai) (645 stars)
+- [**Lodge**](https://github.com/lodge-data/lodge#readme) - Open-source platform that models a company's data as business objects, so people and AI agents can build apps and take governed actions on it over MCP. by [@lodge-data](https://github.com/lodge-data) (116 stars)
 <!-- /AUTOGEN:platforms -->
 
 ## Agent Coding and Software Engineering

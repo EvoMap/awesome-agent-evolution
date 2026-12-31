@@ -1836,5 +1836,18 @@
       "open-source"
     ],
     "stars": 2091
+  },
+  {
+    "name": "Lodge",
+    "repo": "lodge-data/lodge",
+    "description": "Open-source platform that models a company's data as business objects, so people and AI agents can build apps and take governed actions on it over MCP.",
+    "category": "platforms",
+    "maintainer": "lodge-data",
+    "tags": [
+      "ontology",
+      "mcp",
+      "open-source"
+    ],
+    "stars": 116
   }
 ]
